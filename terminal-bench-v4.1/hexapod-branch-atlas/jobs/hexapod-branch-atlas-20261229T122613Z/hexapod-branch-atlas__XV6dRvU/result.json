@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "ef25baca-1ff9-4b9a-ae22-663bd4426e06",
+  "task_name": "private-bench/hexapod-branch-atlas",
+  "trial_name": "hexapod-branch-atlas__XV6dRvU",
+  "trial_uri": "jobs/hexapod-branch-atlas-20261229T122613Z/hexapod-branch-atlas__XV6dRvU",
+  "task_id": {
+    "path": "tasks/hexapod-branch-atlas"
+  },
+  "source": null,
+  "task_checksum": "5d7d9b06b8a8b4c2123f6afb3e1041032eb1c50ce5d7bc5eb26e42f23f9be3f4",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "tasks/hexapod-branch-atlas",
+      "git_url": null,
+      "git_commit_id": null,
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": null
+    },
+    "trial_name": "hexapod-branch-atlas__XV6dRvU",
+    "trials_dir": "jobs/hexapod-branch-atlas-20261229T122613Z",
+    "install_only": false,
+    "atif_versions": null,
+    "atif_allow_major_conversion": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "codex",
+      "import_path": null,
+      "model_name": "openai/gpt-6.3-astra",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {
+        "version": "0.180.0",
+        "reasoning_effort": "max"
+      },
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "ca1ac3b3-4073-43ae-a5e7-8a626a13aebb",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "codex",
+    "version": "0.180.0",
+    "model_info": {
+      "name": "gpt-6.3-astra",
+      "provider": "openai"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 11515361,
+    "n_cache_tokens": 11335317,
+    "n_output_tokens": 51822,
+    "cost_usd": 8.047358799999996,
+    "model_usage": {
+      "gpt-6.3-astra": {
+        "n_input_tokens": 11515361,
+        "n_cache_tokens": 11335317,
+        "n_output_tokens": 51822,
+        "cost_usd": 8.047358799999996
+      }
+    },
+    "rollout_details": null,
+    "metadata": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "verifier_environment_mode": "separate",
+  "exception_info": null,
+  "started_at": "2026-12-29T12:26:16.053653Z",
+  "finished_at": "2026-12-29T12:51:52.315435Z",
+  "environment_setup": {
+    "started_at": "2026-12-29T12:26:16.173827Z",
+    "finished_at": "2026-12-29T12:26:30.604682Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-29T12:26:30.604711Z",
+    "finished_at": "2026-12-29T12:26:30.797078Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-29T12:26:30.797380Z",
+    "finished_at": "2026-12-29T12:50:33.633022Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-29T12:50:48.997412Z",
+    "finished_at": "2026-12-29T12:51:52.315414Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

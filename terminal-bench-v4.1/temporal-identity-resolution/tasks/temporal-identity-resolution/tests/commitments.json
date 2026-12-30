@@ -1,0 +1,86 @@
+{
+  "align_annexes": {
+    "sha256": "805ebfb87d1a51ba6458e2c02d7b146cbc69cc45872d38c14030e08d660dcf61",
+    "target": 4769217
+  },
+  "align_arcade": {
+    "sha256": "cc529bfc2699826c767f65d71181b7f4046cf7bbc69d73523d1a3ebc915aa96f",
+    "target": 1573488
+  },
+  "align_market": {
+    "sha256": "54baf139ed85c59fc2c87aafbd954cb1e83aae42717755aa33dd2bacec6bd3d5",
+    "target": 5443095
+  },
+  "align_rates": {
+    "sha256": "8c22f8fe55548d6ffc5b85b0f4e642b45ba393c0759c3fc94014a38af65840fc",
+    "target": 7569951
+  },
+  "align_relays": {
+    "sha256": "d2faa6ff6219d64565e82582a5efeef0608ed4e840dfaa7e5db7e28efeb7acd9",
+    "target": 252796
+  },
+  "align_switchyard": {
+    "sha256": "291d9ea683722fe59bba34ec4c84268d9c7d602c0fcd27b52b1e83eef21c1b41",
+    "target": 1747743
+  },
+  "align_terminals": {
+    "sha256": "995bb9d71d171ecff1309647f0a33d597b0c62f183b4f86f7e1d6636a674ee8f",
+    "target": 4463847
+  },
+  "docket_archive": {
+    "sha256": "93b9dd0aeaa57412b55975d3e0369530440e1e95842b4d58e48983050cc8831c",
+    "target": 548250
+  },
+  "docket_escrow": {
+    "sha256": "b1aa8aef53b1d3dd3695a6f13ec9baa919455b666aaecc53f498808e89f2c570",
+    "target": 484633
+  },
+  "docket_exchange": {
+    "sha256": "5c8308db384ff0836b7d4977e8d51d1e031e658eac30b6b13a6b1831643fa5ce",
+    "target": 817350
+  },
+  "docket_households": {
+    "sha256": "ddf4bc23694d9168251ac7c2f45bf6c2d156748cbef4cea1bfabf8d15a1bcd91",
+    "target": 411189
+  },
+  "docket_index": {
+    "sha256": "39f679c28960ae628d2df45b6be29b8e58baf97a4d1c53653fa2a67c35e52127",
+    "target": 637618
+  },
+  "docket_intake": {
+    "sha256": "90e55a8abdc5f7a22cc181759b9942a9cbfe50476e0af4b92213383830e6a508",
+    "target": 355630
+  },
+  "docket_moves": {
+    "sha256": "cde763bbd8160f336849cc689a17b811a16029f46b9ee37a8d5d10c524c6f3bc",
+    "target": 613034
+  },
+  "screen_branches": {
+    "sha256": "b245b8d2506b7095d5d75beea548b5e840c2b2b3c42392116b71709320a6aa22",
+    "target": 399170
+  },
+  "screen_cardfile": {
+    "sha256": "6396181d0198a5953d3434a7463166d9282da2ccb0dc5c6faae7ab885fc57cef",
+    "target": 995549
+  },
+  "screen_circuit": {
+    "sha256": "c704c682a87c14ee3497ce07870cc5b368704e4988a18cc763aa8f300d75ae07",
+    "target": 1446555
+  },
+  "screen_counties": {
+    "sha256": "8771487107281dde03c56d7ee5382161e46cc50fdc6582c1af4ce38cc180da03",
+    "target": 524697
+  },
+  "screen_depots": {
+    "sha256": "4670b007f6574661a6896d491a816c2625462f6822c12dc3ca079e66f9d45c49",
+    "target": 1143831
+  },
+  "screen_ferries": {
+    "sha256": "ed358d7cca040766a1a6667c4eda1f864a9dc29aefe68ec34e3b4c1d77ccdf6b",
+    "target": 771217
+  },
+  "screen_quays": {
+    "sha256": "1498e56ca52bc7562f8ed3cdfe40010a3431866654ef1b73d062f8019f55084e",
+    "target": 257028
+  }
+}

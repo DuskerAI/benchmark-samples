@@ -1,0 +1,293 @@
+{
+  "id": "TIN",
+  "sailings": {
+    "PIER": {
+      "day": 10,
+      "freight": 6,
+      "insurance": 2,
+      "currency": "NB"
+    }
+  },
+  "facts": {
+    "PIER/301": [
+      900,
+      5,
+      10,
+      "C",
+      1
+    ],
+    "PIER/302": [
+      321,
+      7,
+      11,
+      "W",
+      1
+    ],
+    "PIER/303": [
+      898,
+      5,
+      10,
+      "C",
+      1
+    ],
+    "PIER/304": [
+      897,
+      5,
+      10,
+      "C",
+      0
+    ]
+  },
+  "lines": {
+    "PIER/301": {
+      "mass": 1,
+      "family": "Drive",
+      "origin": "ME",
+      "lot": 3,
+      "price": 0,
+      "kind": "warranty",
+      "runs": [
+        [
+          2,
+          711
+        ],
+        [
+          100,
+          1211
+        ]
+      ],
+      "bonded": true,
+      "print": "KNN"
+    },
+    "PIER/302": {
+      "mass": 1,
+      "family": "Drive",
+      "origin": "ME",
+      "lot": 3,
+      "price": 1301,
+      "kind": "sale",
+      "runs": [
+        [
+          2,
+          711
+        ],
+        [
+          100,
+          1211
+        ]
+      ],
+      "bonded": true,
+      "print": "XX-"
+    },
+    "PIER/303": {
+      "mass": 1,
+      "family": "Drive",
+      "origin": "ME",
+      "lot": 3,
+      "price": 1301,
+      "kind": "sale",
+      "runs": [
+        [
+          2,
+          711
+        ],
+        [
+          100,
+          1211
+        ]
+      ],
+      "bonded": true,
+      "print": "XXX"
+    },
+    "PIER/304": {
+      "mass": 1,
+      "family": "Drive",
+      "origin": "ME",
+      "lot": 3,
+      "price": 1301,
+      "kind": "sale",
+      "runs": [
+        [
+          2,
+          711
+        ],
+        [
+          100,
+          1211
+        ]
+      ],
+      "bonded": true,
+      "print": "XXX"
+    }
+  },
+  "notices": [
+    {
+      "key": "DAY",
+      "type": "fx",
+      "rev": 1,
+      "posted": 1,
+      "status": "accepted",
+      "rank": 1,
+      "from": 1,
+      "to": 366,
+      "currency": "NB",
+      "num": 1,
+      "den": 2
+    },
+    {
+      "key": "BAND",
+      "type": "tariff",
+      "rev": 1,
+      "posted": 1,
+      "status": "accepted",
+      "rank": 1,
+      "from": 1,
+      "to": 366,
+      "family": "Drive",
+      "threshold": 20,
+      "small": [
+        "P1",
+        1234
+      ],
+      "large": [
+        "P2",
+        2250
+      ]
+    },
+    {
+      "key": "FORM",
+      "type": "proof",
+      "rev": 1,
+      "posted": 1,
+      "status": "accepted",
+      "rank": 1,
+      "from": 1,
+      "to": 366,
+      "origin": "ME",
+      "family": "*",
+      "allows": "KR"
+    },
+    {
+      "key": "COAST",
+      "type": "permit",
+      "rev": 1,
+      "posted": 1,
+      "status": "accepted",
+      "name": "K",
+      "limit": 4,
+      "cut": 1001,
+      "cap": 6
+    },
+    {
+      "key": "RED",
+      "type": "permit",
+      "rev": 1,
+      "posted": 1,
+      "status": "accepted",
+      "name": "R",
+      "limit": 4,
+      "cut": 1001,
+      "cap": 3
+    },
+    {
+      "key": "PORT",
+      "type": "return",
+      "rev": 1,
+      "posted": 14,
+      "status": "accepted",
+      "line": "PIER/301",
+      "lo": 2,
+      "hi": 5,
+      "mode": "export",
+      "out": 13
+    },
+    {
+      "key": "NOTE",
+      "type": "price",
+      "rev": 1,
+      "posted": 20,
+      "status": "accepted",
+      "rank": 3,
+      "from": 10,
+      "to": 10,
+      "line": "PIER/303",
+      "value": 1234
+    },
+    {
+      "key": "PORT",
+      "type": "return",
+      "rev": 2,
+      "posted": 26,
+      "status": "withdrawn"
+    },
+    {
+      "key": "C1",
+      "type": "bond",
+      "rev": 1,
+      "posted": 1,
+      "status": "accepted",
+      "covers": {
+        "PIER/301": "KR",
+        "PIER/302": "K",
+        "PIER/303": "KR"
+      }
+    },
+    {
+      "key": "C2",
+      "type": "bond",
+      "rev": 1,
+      "posted": 1,
+      "status": "accepted",
+      "covers": {
+        "PIER/301": "K",
+        "PIER/304": "R"
+      }
+    },
+    {
+      "key": "C3",
+      "type": "bond",
+      "rev": 1,
+      "posted": 1,
+      "status": "accepted",
+      "covers": {
+        "PIER/303": "KR",
+        "PIER/304": "KR"
+      }
+    },
+    {
+      "key": "C3",
+      "type": "bond",
+      "rev": 2,
+      "posted": 15,
+      "status": "withdrawn"
+    }
+  ],
+  "filings": [
+    12,
+    15,
+    24,
+    28
+  ],
+  "cash": [
+    [
+      15,
+      80
+    ],
+    [
+      14,
+      301
+    ],
+    [
+      13,
+      7
+    ],
+    [
+      12,
+      100
+    ],
+    [
+      25,
+      1500
+    ]
+  ]
+}

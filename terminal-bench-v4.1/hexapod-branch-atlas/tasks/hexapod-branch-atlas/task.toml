@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = ["/app/output"]
+
+[task]
+name = "private-bench/hexapod-branch-atlas"
+version = "3.0.1"
+description = "Synthesize safe two-bank inspection motion with shared trim, timing and vibration constraints for a SolidCraft hexapod."
+keywords = ["kinematics", "cad", "trajectory-optimization", "vibration", "robotics"]
+authors = [{ name = "dusker-ai", email = "aditya.maurya@dusker.ai" }]
+
+[metadata]
+author_name = "dusker-ai"
+author_email = "aditya.maurya@dusker.ai"
+expert_time_estimate_hours = 24
+category = "Hardware"
+subcategory = "Robotics"
+tags = ["kinematics", "cad", "trajectory-optimization", "vibration", "robotics"]
+
+[agent]
+user = "planner"
+timeout_sec = 28800.0
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 1080.0
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+build_timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+network_mode = "public"

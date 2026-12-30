@@ -1,0 +1,50 @@
+{
+    "schema_version": 1,
+    "id": "a30dd226-de3c-4712-9388-1ce7d67854ee",
+    "started_at": "2026-12-29T18:23:29.546628",
+    "updated_at": "2026-12-29T19:02:34.852046",
+    "finished_at": "2026-12-29T19:02:34.852046",
+    "n_total_trials": 5,
+    "stats": {
+        "n_completed_trials": 5,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "codex__gpt-6.3-astra__adhoc": {
+                "n_trials": 5,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.2
+                    }
+                ],
+                "pass_at_k": {
+                    "2": 0.3999999999999999,
+                    "4": 0.8,
+                    "5": 1.0
+                },
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "bilinear-dsp-retargeting__dXkkzYA",
+                            "bilinear-dsp-retargeting__25Myd5A",
+                            "bilinear-dsp-retargeting__56B84Ch",
+                            "bilinear-dsp-retargeting__kBkG9Bc"
+                        ],
+                        "1.0": [
+                            "bilinear-dsp-retargeting__wnD5F4m"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 63763870,
+        "n_cache_tokens": 62997870,
+        "n_output_tokens": 355399,
+        "cost_usd": 45.543108
+    }
+}

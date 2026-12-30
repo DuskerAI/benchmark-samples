@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "f3a84b66-acda-44a0-86da-ae6c510d6aca",
+  "task_name": "private-bench/temporal-identity-resolution",
+  "trial_name": "temporal-identity-resolution__4kMgrgN",
+  "trial_uri": "jobs/temporal-identity-resolution-20261229T163254Z/temporal-identity-resolution__4kMgrgN",
+  "task_id": {
+    "path": "tasks/temporal-identity-resolution"
+  },
+  "source": null,
+  "task_checksum": "138a5a48b3bf138a6e375e144806f393516f20c8bdb217b1f0471c00f386b735",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "tasks/temporal-identity-resolution",
+      "git_url": null,
+      "git_commit_id": null,
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": null
+    },
+    "trial_name": "temporal-identity-resolution__4kMgrgN",
+    "trials_dir": "jobs/temporal-identity-resolution-20261229T163254Z",
+    "install_only": false,
+    "atif_versions": null,
+    "atif_allow_major_conversion": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "codex",
+      "import_path": null,
+      "model_name": "openai/gpt-6.3-astra",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {
+        "version": "0.180.0",
+        "reasoning_effort": "max"
+      },
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "e7fdab85-a3f9-48d2-84af-113fbd7f89f9",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "codex",
+    "version": "0.180.0",
+    "model_info": {
+      "name": "gpt-6.3-astra",
+      "provider": "openai"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 32235089,
+    "n_cache_tokens": 32032346,
+    "n_output_tokens": 126828,
+    "cost_usd": 19.508002400000006,
+    "model_usage": {
+      "gpt-6.3-astra": {
+        "n_input_tokens": 32235089,
+        "n_cache_tokens": 32032346,
+        "n_output_tokens": 126828,
+        "cost_usd": 19.508002400000006
+      }
+    },
+    "rollout_details": null,
+    "metadata": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "verifier_environment_mode": "separate",
+  "exception_info": null,
+  "started_at": "2026-12-29T16:32:56.920359Z",
+  "finished_at": "2026-12-29T17:35:23.592980Z",
+  "environment_setup": {
+    "started_at": "2026-12-29T16:32:57.054115Z",
+    "finished_at": "2026-12-29T16:33:02.041543Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-29T16:33:02.041564Z",
+    "finished_at": "2026-12-29T16:33:02.255889Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-29T16:33:02.256220Z",
+    "finished_at": "2026-12-29T17:30:08.328723Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-29T17:30:20.025896Z",
+    "finished_at": "2026-12-29T17:35:23.592963Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

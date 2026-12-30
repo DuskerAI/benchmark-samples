@@ -1,0 +1,111 @@
+{
+  "offices": [
+    {
+      "id": "Pier",
+      "parent": null
+    }
+  ],
+  "rows": [
+    {
+      "id": "x",
+      "office": "Pier",
+      "day": 2,
+      "keys": [
+        "k",
+        "l"
+      ]
+    },
+    {
+      "id": "y",
+      "office": "Pier",
+      "day": 2,
+      "keys": [
+        "k",
+        "l"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "tie",
+      "x": "x",
+      "y": "y",
+      "day": 3
+    }
+  ],
+  "public": [
+    {
+      "id": "Q0",
+      "x": "x",
+      "y": "y",
+      "day": 3,
+      "fee": 2
+    },
+    {
+      "id": "Q1",
+      "x": "x",
+      "y": "@A",
+      "day": 3,
+      "fee": 1
+    },
+    {
+      "id": "Q2",
+      "x": "y",
+      "y": "@A",
+      "day": 3,
+      "fee": 1
+    }
+  ],
+  "log": [
+    {
+      "id": "new",
+      "at": 4,
+      "lo": 1,
+      "hi": 9,
+      "kind": "vote",
+      "key": "tie",
+      "value": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "one",
+      "at": 1,
+      "lo": 1,
+      "hi": 9,
+      "kind": "lease",
+      "key": "k",
+      "value": "A"
+    },
+    {
+      "id": "old",
+      "at": 2,
+      "lo": 1,
+      "hi": 9,
+      "kind": "vote",
+      "key": "tie",
+      "value": [
+        1,
+        null
+      ]
+    },
+    {
+      "id": "two",
+      "at": 1,
+      "lo": 1,
+      "hi": 9,
+      "kind": "lease",
+      "key": "l",
+      "value": "B"
+    }
+  ],
+  "left": 3,
+  "right": 4,
+  "slack": [
+    0,
+    0
+  ],
+  "select": "gain",
+  "index": 1
+}

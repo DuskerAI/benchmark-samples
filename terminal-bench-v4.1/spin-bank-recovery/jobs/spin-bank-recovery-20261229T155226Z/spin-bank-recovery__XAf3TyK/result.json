@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "67a5d4c5-b243-4bef-bb81-872d15eaa84f",
+  "task_name": "private-bench/spin-bank-recovery",
+  "trial_name": "spin-bank-recovery__XAf3TyK",
+  "trial_uri": "jobs/spin-bank-recovery-20261229T155226Z/spin-bank-recovery__XAf3TyK",
+  "task_id": {
+    "path": "tasks/spin-bank-recovery"
+  },
+  "source": null,
+  "task_checksum": "6ac43ceacb1ad6940151c32315255c9a90d8533e937e9d0fce04e2d8cec8ef16",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "tasks/spin-bank-recovery",
+      "git_url": null,
+      "git_commit_id": null,
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": null
+    },
+    "trial_name": "spin-bank-recovery__XAf3TyK",
+    "trials_dir": "jobs/spin-bank-recovery-20261229T155226Z",
+    "install_only": false,
+    "atif_versions": null,
+    "atif_allow_major_conversion": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "codex",
+      "import_path": null,
+      "model_name": "openai/gpt-6.3-astra",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {
+        "version": "0.180.0",
+        "reasoning_effort": "max"
+      },
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "0b6af1be-9b7f-4dd7-b24f-01bd5f1d0a53",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "codex",
+    "version": "0.180.0",
+    "model_info": {
+      "name": "gpt-6.3-astra",
+      "provider": "openai"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 7150195,
+    "n_cache_tokens": 7020684,
+    "n_output_tokens": 47778,
+    "cost_usd": 5.755481600000002,
+    "model_usage": {
+      "gpt-6.3-astra": {
+        "n_input_tokens": 7150195,
+        "n_cache_tokens": 7020684,
+        "n_output_tokens": 47778,
+        "cost_usd": 5.755481600000002
+      }
+    },
+    "rollout_details": null,
+    "metadata": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 1.0
+    }
+  },
+  "verifier_environment_mode": "separate",
+  "exception_info": null,
+  "started_at": "2026-12-29T15:52:29.622351Z",
+  "finished_at": "2026-12-29T16:15:10.374739Z",
+  "environment_setup": {
+    "started_at": "2026-12-29T15:52:29.736726Z",
+    "finished_at": "2026-12-29T15:52:46.360937Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-29T15:52:46.360967Z",
+    "finished_at": "2026-12-29T15:52:46.547434Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-29T15:52:46.547786Z",
+    "finished_at": "2026-12-29T16:14:17.815556Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-29T16:14:30.641524Z",
+    "finished_at": "2026-12-29T16:15:10.374670Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}

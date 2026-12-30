@@ -1,0 +1,8 @@
+[project]
+name = "customs-declaration-reconciliation-verifier"
+version = "4.0.1"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "numpy==2.3.5",
+    "pillow==12.2.0",
+]

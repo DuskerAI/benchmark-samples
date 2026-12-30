@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = ["/app/output"]
+
+[task]
+name = "private-bench/bilinear-dsp-retargeting"
+version = "1.2.1"
+description = "Compile calibrated bilinear operators onto a multiplier-limited signal processor with shared coefficient pages."
+authors = [{ name = "dusker-ai", email = "aditya.maurya@dusker.ai" }]
+keywords = ["dsp", "hardware", "tensor-decomposition", "optimization", "exact-arithmetic"]
+
+[metadata]
+author_name = "dusker-ai"
+author_email = "aditya.maurya@dusker.ai"
+expert_time_estimate_hours = 32
+difficulty = "hard"
+category = "Hardware"
+subcategory = "Digital signal processing"
+tags = ["dsp", "tensor-decomposition", "compilers", "synthesis"]
+
+[agent]
+user = "planner"
+timeout_sec = 28800.0
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 3300.0
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+build_timeout_sec = 900.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+network_mode = "public"

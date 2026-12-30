@@ -1,0 +1,5 @@
+[project]
+name = "bilinear-dsp-retargeting-verifier"
+version = "1.2.1"
+requires-python = ">=3.13,<3.14"
+dependencies = ["numpy==2.3.5", "scipy==1.16.3"]

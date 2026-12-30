@@ -1,0 +1,19 @@
+[project]
+name = "temporal-identity-resolution-verifier"
+version = "4.4.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "absl-py==2.3.1",
+    "immutabledict==4.2.2",
+    "llvmlite==0.45.1",
+    "numba==0.62.1",
+    "numpy==2.3.5",
+    "ortools==9.14.6206",
+    "pandas==2.3.3",
+    "protobuf==6.31.1",
+    "python-dateutil==2.9.0.post0",
+    "pytz==2025.2",
+    "six==1.17.0",
+    "typing-extensions==4.15.0",
+    "tzdata==2025.2",
+]

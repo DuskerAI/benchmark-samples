@@ -1,0 +1,5378 @@
+{
+ "ASTER/125": {
+  "border": 1,
+  "business": 22,
+  "roads": "ACDUCA-A",
+  "seals": "LV",
+  "tally": 6
+ },
+ "ASTER/182": {
+  "border": 3,
+  "business": 23,
+  "roads": "DCWUDCPUPD-E",
+  "seals": "LP?",
+  "tally": 6
+ },
+ "ASTER/220": {
+  "border": 3,
+  "business": 21,
+  "roads": "WL-B",
+  "seals": "BQ",
+  "tally": 5
+ },
+ "ASTER/319": {
+  "border": 1,
+  "business": 42,
+  "roads": "PCRPCPLPUPCWCUCRPC-D",
+  "seals": "GNP",
+  "tally": 4
+ },
+ "ASTER/356": {
+  "border": 8,
+  "business": 41,
+  "roads": "CPC-F",
+  "seals": "GV",
+  "tally": 3
+ },
+ "ASTER/396": {
+  "border": 4,
+  "business": 42,
+  "roads": "CWCDC-C",
+  "seals": "X??",
+  "tally": 5
+ },
+ "ASTER/485": {
+  "border": 8,
+  "business": 12,
+  "roads": "CRC-E",
+  "seals": "DT",
+  "tally": 5
+ },
+ "ASTER/508": {
+  "border": 3,
+  "business": 11,
+  "roads": "RAAWCLUPLL-B",
+  "seals": "D?",
+  "tally": 7
+ },
+ "ASTER/510": {
+  "border": 1,
+  "business": 33,
+  "roads": "CR-A",
+  "seals": "?",
+  "tally": 3
+ },
+ "ASTER/539": {
+  "border": 3,
+  "business": 31,
+  "roads": "ALWDLWLCPULDCLRU-D",
+  "seals": "??",
+  "tally": 2
+ },
+ "ASTER/543": {
+  "border": 4,
+  "business": 32,
+  "roads": "ACWAP-C",
+  "seals": "NRW",
+  "tally": 5
+ },
+ "ASTER/584": {
+  "border": 1,
+  "business": 91,
+  "roads": "CDC-F",
+  "seals": "CD",
+  "tally": 3
+ },
+ "ASTER/594": {
+  "border": 2,
+  "business": 23,
+  "roads": "DAURCC-A",
+  "seals": "Q",
+  "tally": 5
+ },
+ "ASTER/712": {
+  "border": 2,
+  "business": 22,
+  "roads": "LCDA-C",
+  "seals": "E",
+  "tally": 2
+ },
+ "ASTER/723": {
+  "border": 3,
+  "business": 11,
+  "roads": "ADWCCCACCRCA-E",
+  "seals": "TX?",
+  "tally": 5
+ },
+ "ASTER/724": {
+  "border": 3,
+  "business": 41,
+  "roads": "DUDCCCCCCAUCDWCC-F",
+  "seals": "??",
+  "tally": 2
+ },
+ "ASTER/746": {
+  "border": 1,
+  "business": 12,
+  "roads": "DCUWU-B",
+  "seals": "A",
+  "tally": 4
+ },
+ "ASTER/769": {
+  "border": 4,
+  "business": 11,
+  "roads": "RUUA-D",
+  "seals": "AK",
+  "tally": 5
+ },
+ "ASTER/835": {
+  "border": 4,
+  "business": 33,
+  "roads": "LDARCAR-A",
+  "seals": "BT?",
+  "tally": 2
+ },
+ "ASTER/881": {
+  "border": 3,
+  "business": 32,
+  "roads": "AUALURCA-B",
+  "seals": "A",
+  "tally": 4
+ },
+ "ASTER/899": {
+  "border": 2,
+  "business": 31,
+  "roads": "RALPA-C",
+  "seals": "QS",
+  "tally": 2
+ },
+ "ASTER/943": {
+  "border": 2,
+  "business": 42,
+  "roads": "CWRCDPAPUD-D",
+  "seals": "CFU",
+  "tally": 6
+ },
+ "ASTER/977": {
+  "border": 3,
+  "business": 21,
+  "roads": "LD-E",
+  "seals": "O?",
+  "tally": 6
+ },
+ "ASTER/986": {
+  "border": 8,
+  "business": 91,
+  "roads": "UADUL-F",
+  "seals": "LM?",
+  "tally": 4
+ },
+ "BANNER/125": {
+  "border": 2,
+  "business": 11,
+  "roads": "DAULCLUWAR-E",
+  "seals": "I?",
+  "tally": 5
+ },
+ "BANNER/160": {
+  "border": 2,
+  "business": 91,
+  "roads": "RU-F",
+  "seals": "OP",
+  "tally": 4
+ },
+ "BANNER/194": {
+  "border": 2,
+  "business": 31,
+  "roads": "CRUUPUWLWCPLDPLDDC-C",
+  "seals": "I",
+  "tally": 6
+ },
+ "BANNER/215": {
+  "border": 8,
+  "business": 31,
+  "roads": "ADDRL-A",
+  "seals": "GLW",
+  "tally": 3
+ },
+ "BANNER/231": {
+  "border": 3,
+  "business": 11,
+  "roads": "ALUDC-B",
+  "seals": "A",
+  "tally": 3
+ },
+ "BANNER/304": {
+  "border": 3,
+  "business": 33,
+  "roads": "RA-D",
+  "seals": "ABC",
+  "tally": 3
+ },
+ "BANNER/329": {
+  "border": 1,
+  "business": 21,
+  "roads": "R-C",
+  "seals": "AN",
+  "tally": 2
+ },
+ "BANNER/385": {
+  "border": 1,
+  "business": 41,
+  "roads": "L-D",
+  "seals": "CSV",
+  "tally": 5
+ },
+ "BANNER/398": {
+  "border": 4,
+  "business": 23,
+  "roads": "DALPCLC-A",
+  "seals": "??",
+  "tally": 4
+ },
+ "BANNER/399": {
+  "border": 4,
+  "business": 23,
+  "roads": "WC-F",
+  "seals": "?",
+  "tally": 5
+ },
+ "BANNER/433": {
+  "border": 8,
+  "business": 11,
+  "roads": "CAPAWWARC-B",
+  "seals": "JU",
+  "tally": 6
+ },
+ "BANNER/435": {
+  "border": 3,
+  "business": 22,
+  "roads": "AWLLWLAAAPRWARUA-E",
+  "seals": "?",
+  "tally": 2
+ },
+ "BANNER/465": {
+  "border": 3,
+  "business": 42,
+  "roads": "UUULURWUA-E",
+  "seals": "DI",
+  "tally": 4
+ },
+ "BANNER/516": {
+  "border": 8,
+  "business": 42,
+  "roads": "UWARCARPRLLWAC-A",
+  "seals": "GM?",
+  "tally": 4
+ },
+ "BANNER/522": {
+  "border": 3,
+  "business": 41,
+  "roads": "CPDRCRAUWLDURAWDDPDC-B",
+  "seals": "CIW",
+  "tally": 3
+ },
+ "BANNER/532": {
+  "border": 3,
+  "business": 32,
+  "roads": "AL-F",
+  "seals": "KN",
+  "tally": 7
+ },
+ "BANNER/562": {
+  "border": 4,
+  "business": 12,
+  "roads": "AWRPAUC-C",
+  "seals": "KL?",
+  "tally": 7
+ },
+ "BANNER/630": {
+  "border": 1,
+  "business": 12,
+  "roads": "DDRWDDURDLAUD-D",
+  "seals": "UWX",
+  "tally": 4
+ },
+ "BANNER/683": {
+  "border": 1,
+  "business": 11,
+  "roads": "CCPUWADLCC-A",
+  "seals": "CJ",
+  "tally": 6
+ },
+ "BANNER/707": {
+  "border": 4,
+  "business": 21,
+  "roads": "CCCWCWCLACAPC-C",
+  "seals": "NPU",
+  "tally": 6
+ },
+ "BANNER/779": {
+  "border": 2,
+  "business": 31,
+  "roads": "C-D",
+  "seals": "S?",
+  "tally": 8
+ },
+ "BANNER/894": {
+  "border": 2,
+  "business": 33,
+  "roads": "CUAWLWADAPRAC-B",
+  "seals": "JT",
+  "tally": 6
+ },
+ "BANNER/895": {
+  "border": 8,
+  "business": 32,
+  "roads": "CLA-F",
+  "seals": "CI",
+  "tally": 4
+ },
+ "BANNER/909": {
+  "border": 3,
+  "business": 91,
+  "roads": "CUARCALURAWDWDC-E",
+  "seals": "X",
+  "tally": 5
+ },
+ "BIRCH/147": {
+  "border": 2,
+  "business": 91,
+  "roads": "RCPUCUAWADAPR-E",
+  "seals": "FKQ",
+  "tally": 5
+ },
+ "BIRCH/157": {
+  "border": 2,
+  "business": 41,
+  "roads": "ALUDAADAUWA-B",
+  "seals": "G?",
+  "tally": 6
+ },
+ "BIRCH/159": {
+  "border": 3,
+  "business": 42,
+  "roads": "CAAADPL-D",
+  "seals": "?",
+  "tally": 5
+ },
+ "BIRCH/220": {
+  "border": 1,
+  "business": 33,
+  "roads": "ACA-A",
+  "seals": "HJ",
+  "tally": 5
+ },
+ "BIRCH/278": {
+  "border": 4,
+  "business": 23,
+  "roads": "AWDAUU-C",
+  "seals": "FW",
+  "tally": 2
+ },
+ "BIRCH/284": {
+  "border": 4,
+  "business": 22,
+  "roads": "CACD-F",
+  "seals": "OP",
+  "tally": 5
+ },
+ "BIRCH/338": {
+  "border": 8,
+  "business": 21,
+  "roads": "DLCWRC-D",
+  "seals": "F?",
+  "tally": 4
+ },
+ "BIRCH/340": {
+  "border": 8,
+  "business": 11,
+  "roads": "RUDWCCPCPUWC-F",
+  "seals": "D?",
+  "tally": 1
+ },
+ "BIRCH/495": {
+  "border": 3,
+  "business": 32,
+  "roads": "RR-B",
+  "seals": "RS",
+  "tally": 5
+ },
+ "BIRCH/541": {
+  "border": 1,
+  "business": 31,
+  "roads": "RR-C",
+  "seals": "C",
+  "tally": 7
+ },
+ "BIRCH/564": {
+  "border": 3,
+  "business": 33,
+  "roads": "CCPACLDWCLWCUC-A",
+  "seals": "AK?",
+  "tally": 4
+ },
+ "BIRCH/567": {
+  "border": 1,
+  "business": 12,
+  "roads": "CLCRALC-E",
+  "seals": "IU",
+  "tally": 2
+ },
+ "BIRCH/664": {
+  "border": 1,
+  "business": 42,
+  "roads": "LACPRPCPLU-F",
+  "seals": "PR",
+  "tally": 7
+ },
+ "BIRCH/693": {
+  "border": 1,
+  "business": 23,
+  "roads": "AWCLPALD-A",
+  "seals": "MX?",
+  "tally": 3
+ },
+ "BIRCH/725": {
+  "border": 3,
+  "business": 22,
+  "roads": "W-B",
+  "seals": "BG",
+  "tally": 4
+ },
+ "BIRCH/767": {
+  "border": 1,
+  "business": 32,
+  "roads": "ARDPUA-C",
+  "seals": "KV",
+  "tally": 5
+ },
+ "BIRCH/771": {
+  "border": 8,
+  "business": 11,
+  "roads": "ACUWLLCWA-E",
+  "seals": "T?",
+  "tally": 4
+ },
+ "BIRCH/774": {
+  "border": 8,
+  "business": 12,
+  "roads": "RPCCCDAACCAR-D",
+  "seals": "LS?",
+  "tally": 3
+ },
+ "BIRCH/782": {
+  "border": 2,
+  "business": 31,
+  "roads": "CCPRC-F",
+  "seals": "RV",
+  "tally": 4
+ },
+ "BIRCH/813": {
+  "border": 2,
+  "business": 41,
+  "roads": "CUPRPRACUWDCRUDL-E",
+  "seals": "LV",
+  "tally": 4
+ },
+ "BIRCH/851": {
+  "border": 3,
+  "business": 21,
+  "roads": "DACWCCAACCDCRWLRC-B",
+  "seals": "L?",
+  "tally": 7
+ },
+ "BIRCH/879": {
+  "border": 3,
+  "business": 23,
+  "roads": "CLCRWCUWCPDU-D",
+  "seals": "V??",
+  "tally": 5
+ },
+ "BIRCH/887": {
+  "border": 4,
+  "business": 33,
+  "roads": "R-C",
+  "seals": "J?",
+  "tally": 6
+ },
+ "BIRCH/955": {
+  "border": 4,
+  "business": 91,
+  "roads": "DUWCPLUDRCPLC-A",
+  "seals": "Q?",
+  "tally": 6
+ },
+ "CERES/146": {
+  "border": 3,
+  "business": 11,
+  "roads": "ULCU-B",
+  "seals": "?",
+  "tally": 7
+ },
+ "CERES/154": {
+  "border": 2,
+  "business": 12,
+  "roads": "CRLLARRCCCACC-C",
+  "seals": "HU",
+  "tally": 1
+ },
+ "CERES/164": {
+  "border": 2,
+  "business": 22,
+  "roads": "DLPLRWCDR-A",
+  "seals": "PV?",
+  "tally": 5
+ },
+ "CERES/190": {
+  "border": 3,
+  "business": 23,
+  "roads": "AA-E",
+  "seals": "DO?",
+  "tally": 3
+ },
+ "CERES/202": {
+  "border": 4,
+  "business": 41,
+  "roads": "AARA-D",
+  "seals": "EO",
+  "tally": 5
+ },
+ "CERES/223": {
+  "border": 1,
+  "business": 42,
+  "roads": "DAWLPU-F",
+  "seals": "AM",
+  "tally": 3
+ },
+ "CERES/270": {
+  "border": 1,
+  "business": 91,
+  "roads": "CDD-B",
+  "seals": "V?",
+  "tally": 4
+ },
+ "CERES/279": {
+  "border": 4,
+  "business": 21,
+  "roads": "CWDWCAPCL-E",
+  "seals": "QS",
+  "tally": 7
+ },
+ "CERES/298": {
+  "border": 8,
+  "business": 31,
+  "roads": "A-D",
+  "seals": "ST",
+  "tally": 5
+ },
+ "CERES/390": {
+  "border": 8,
+  "business": 33,
+  "roads": "ARAUUAPRA-C",
+  "seals": "EUW",
+  "tally": 4
+ },
+ "CERES/392": {
+  "border": 8,
+  "business": 32,
+  "roads": "CWLR-F",
+  "seals": "A?",
+  "tally": 4
+ },
+ "CERES/489": {
+  "border": 3,
+  "business": 31,
+  "roads": "LWRUDAWAWUCPR-A",
+  "seals": "PU",
+  "tally": 7
+ },
+ "CERES/514": {
+  "border": 1,
+  "business": 22,
+  "roads": "CC-C",
+  "seals": "MX",
+  "tally": 8
+ },
+ "CERES/585": {
+  "border": 1,
+  "business": 21,
+  "roads": "CRCAALLALCWRCC-D",
+  "seals": "NQ",
+  "tally": 5
+ },
+ "CERES/596": {
+  "border": 1,
+  "business": 41,
+  "roads": "DCLCLLUUA-F",
+  "seals": "LN",
+  "tally": 4
+ },
+ "CERES/603": {
+  "border": 3,
+  "business": 42,
+  "roads": "AADLCLAWCD-A",
+  "seals": "EL",
+  "tally": 4
+ },
+ "CERES/606": {
+  "border": 4,
+  "business": 12,
+  "roads": "URDAAUCRD-E",
+  "seals": "GO",
+  "tally": 5
+ },
+ "CERES/642": {
+  "border": 4,
+  "business": 11,
+  "roads": "UA-B",
+  "seals": "KLV",
+  "tally": 7
+ },
+ "CERES/688": {
+  "border": 2,
+  "business": 33,
+  "roads": "PLAL-A",
+  "seals": "TV?",
+  "tally": 5
+ },
+ "CERES/721": {
+  "border": 2,
+  "business": 23,
+  "roads": "ARLCLUPLC-F",
+  "seals": "BNP",
+  "tally": 3
+ },
+ "CERES/811": {
+  "border": 3,
+  "business": 91,
+  "roads": "LCLPCDAPA-C",
+  "seals": "EU?",
+  "tally": 1
+ },
+ "CERES/812": {
+  "border": 3,
+  "business": 32,
+  "roads": "AARACCRL-B",
+  "seals": "EN",
+  "tally": 6
+ },
+ "CERES/959": {
+  "border": 8,
+  "business": 42,
+  "roads": "L-D",
+  "seals": "G?",
+  "tally": 1
+ },
+ "CERES/966": {
+  "border": 8,
+  "business": 11,
+  "roads": "LL-E",
+  "seals": "?",
+  "tally": 6
+ },
+ "CLOVE/123": {
+  "border": 2,
+  "business": 21,
+  "roads": "CWR-A",
+  "seals": "LO",
+  "tally": 5
+ },
+ "CLOVE/170": {
+  "border": 2,
+  "business": 41,
+  "roads": "ACCRUU-B",
+  "seals": "JP",
+  "tally": 5
+ },
+ "CLOVE/177": {
+  "border": 3,
+  "business": 21,
+  "roads": "ADCDDPUPALWDA-C",
+  "seals": "DKP",
+  "tally": 6
+ },
+ "CLOVE/204": {
+  "border": 3,
+  "business": 42,
+  "roads": "RA-E",
+  "seals": "BP",
+  "tally": 2
+ },
+ "CLOVE/226": {
+  "border": 4,
+  "business": 31,
+  "roads": "UDAR-D",
+  "seals": "DIQ",
+  "tally": 5
+ },
+ "CLOVE/294": {
+  "border": 3,
+  "business": 31,
+  "roads": "RUWUD-F",
+  "seals": "IJM",
+  "tally": 1
+ },
+ "CLOVE/321": {
+  "border": 3,
+  "business": 32,
+  "roads": "DPDAPALPLDWUWU-C",
+  "seals": "AP?",
+  "tally": 2
+ },
+ "CLOVE/365": {
+  "border": 4,
+  "business": 11,
+  "roads": "UUULAWAPRAWD-D",
+  "seals": "H",
+  "tally": 3
+ },
+ "CLOVE/417": {
+  "border": 1,
+  "business": 22,
+  "roads": "DUC-A",
+  "seals": "V?",
+  "tally": 3
+ },
+ "CLOVE/418": {
+  "border": 2,
+  "business": 11,
+  "roads": "LWRWRL-E",
+  "seals": "UV?",
+  "tally": 4
+ },
+ "CLOVE/419": {
+  "border": 1,
+  "business": 23,
+  "roads": "CWRCLWCW-F",
+  "seals": "J",
+  "tally": 9
+ },
+ "CLOVE/432": {
+  "border": 2,
+  "business": 12,
+  "roads": "CPDRACPALC-B",
+  "seals": "DS",
+  "tally": 6
+ },
+ "CLOVE/475": {
+  "border": 8,
+  "business": 33,
+  "roads": "AL-D",
+  "seals": "K?",
+  "tally": 3
+ },
+ "CLOVE/499": {
+  "border": 8,
+  "business": 91,
+  "roads": "LU-F",
+  "seals": "PS",
+  "tally": 4
+ },
+ "CLOVE/509": {
+  "border": 8,
+  "business": 91,
+  "roads": "AWDRPCWADUR-C",
+  "seals": "?",
+  "tally": 5
+ },
+ "CLOVE/511": {
+  "border": 3,
+  "business": 32,
+  "roads": "APDURRDDDUDUUCUU-A",
+  "seals": "AW?",
+  "tally": 5
+ },
+ "CLOVE/565": {
+  "border": 2,
+  "business": 42,
+  "roads": "UDURLWULPDLLWDWL-B",
+  "seals": "W?",
+  "tally": 3
+ },
+ "CLOVE/581": {
+  "border": 2,
+  "business": 22,
+  "roads": "DAUWUPRLRRDDPUCD-E",
+  "seals": "QU?",
+  "tally": 7
+ },
+ "CLOVE/614": {
+  "border": 3,
+  "business": 41,
+  "roads": "R-A",
+  "seals": "FI?",
+  "tally": 1
+ },
+ "CLOVE/621": {
+  "border": 3,
+  "business": 41,
+  "roads": "DWURUU-E",
+  "seals": "CW",
+  "tally": 3
+ },
+ "CLOVE/770": {
+  "border": 1,
+  "business": 12,
+  "roads": "UDLRWLARDWDAPL-F",
+  "seals": "EPQ",
+  "tally": 5
+ },
+ "CLOVE/900": {
+  "border": 4,
+  "business": 11,
+  "roads": "RCUCLCADURWDC-C",
+  "seals": "BE",
+  "tally": 3
+ },
+ "CLOVE/908": {
+  "border": 3,
+  "business": 12,
+  "roads": "LCADRPRU-B",
+  "seals": "HO",
+  "tally": 6
+ },
+ "CLOVE/915": {
+  "border": 1,
+  "business": 31,
+  "roads": "CL-D",
+  "seals": "TX",
+  "tally": 3
+ },
+ "DART/103": {
+  "border": 3,
+  "business": 32,
+  "roads": "CWULRLDDPCCWAACC-F",
+  "seals": "QU",
+  "tally": 0
+ },
+ "DART/233": {
+  "border": 3,
+  "business": 32,
+  "roads": "DUARD-A",
+  "seals": "RT",
+  "tally": 6
+ },
+ "DART/247": {
+  "border": 1,
+  "business": 41,
+  "roads": "UWAALAWUACPUWAWRA-C",
+  "seals": "TX",
+  "tally": 5
+ },
+ "DART/295": {
+  "border": 1,
+  "business": 21,
+  "roads": "CARA-B",
+  "seals": "BJ",
+  "tally": 5
+ },
+ "DART/298": {
+  "border": 8,
+  "business": 11,
+  "roads": "RRACRDLCLARLR-D",
+  "seals": "?",
+  "tally": 1
+ },
+ "DART/337": {
+  "border": 3,
+  "business": 91,
+  "roads": "CPAAR-E",
+  "seals": "?",
+  "tally": 6
+ },
+ "DART/356": {
+  "border": 8,
+  "business": 11,
+  "roads": "CWCCDCD-C",
+  "seals": "PQ",
+  "tally": 4
+ },
+ "DART/369": {
+  "border": 4,
+  "business": 12,
+  "roads": "UAWCRCWRAW-F",
+  "seals": "D?",
+  "tally": 7
+ },
+ "DART/421": {
+  "border": 2,
+  "business": 23,
+  "roads": "UAPWUCAA-D",
+  "seals": "MW",
+  "tally": 6
+ },
+ "DART/513": {
+  "border": 2,
+  "business": 23,
+  "roads": "A-B",
+  "seals": "NR",
+  "tally": 7
+ },
+ "DART/523": {
+  "border": 2,
+  "business": 33,
+  "roads": "AUCA-E",
+  "seals": "JV",
+  "tally": 4
+ },
+ "DART/539": {
+  "border": 3,
+  "business": 22,
+  "roads": "CCWDD-A",
+  "seals": "BG?",
+  "tally": 7
+ },
+ "DART/542": {
+  "border": 1,
+  "business": 31,
+  "roads": "UC-A",
+  "seals": "KL",
+  "tally": 7
+ },
+ "DART/576": {
+  "border": 1,
+  "business": 42,
+  "roads": "DDRACWRPAARLLCD-B",
+  "seals": "KQR",
+  "tally": 3
+ },
+ "DART/629": {
+  "border": 2,
+  "business": 42,
+  "roads": "UCLUPAUARRLUWU-F",
+  "seals": "??",
+  "tally": 1
+ },
+ "DART/661": {
+  "border": 3,
+  "business": 31,
+  "roads": "AU-E",
+  "seals": "B?",
+  "tally": 3
+ },
+ "DART/709": {
+  "border": 3,
+  "business": 32,
+  "roads": "APDRDAPA-C",
+  "seals": "CG",
+  "tally": 8
+ },
+ "DART/739": {
+  "border": 3,
+  "business": 11,
+  "roads": "DWACD-D",
+  "seals": "S",
+  "tally": 4
+ },
+ "DART/790": {
+  "border": 4,
+  "business": 41,
+  "roads": "ACCAWAC-D",
+  "seals": "BTU",
+  "tally": 2
+ },
+ "DART/828": {
+  "border": 4,
+  "business": 21,
+  "roads": "URWAACDUAL-E",
+  "seals": "FMT",
+  "tally": 2
+ },
+ "DART/902": {
+  "border": 8,
+  "business": 33,
+  "roads": "DALDUPDWRDCCLWC-C",
+  "seals": "?",
+  "tally": 4
+ },
+ "DART/990": {
+  "border": 8,
+  "business": 33,
+  "roads": "UDAAUDUARADLULCR-A",
+  "seals": "J",
+  "tally": 5
+ },
+ "DART/992": {
+  "border": 8,
+  "business": 23,
+  "roads": "RUWLDUULC-B",
+  "seals": "G?",
+  "tally": 7
+ },
+ "DART/993": {
+  "border": 3,
+  "business": 12,
+  "roads": "LRPD-F",
+  "seals": "NRW",
+  "tally": 3
+ },
+ "DELTA/111": {
+  "border": 8,
+  "business": 41,
+  "roads": "ULLALAA-B",
+  "seals": "BH",
+  "tally": 3
+ },
+ "DELTA/155": {
+  "border": 8,
+  "business": 42,
+  "roads": "APRADL-C",
+  "seals": "CF",
+  "tally": 6
+ },
+ "DELTA/197": {
+  "border": 8,
+  "business": 21,
+  "roads": "AUCUCRWRRCRLPDALA-A",
+  "seals": "H",
+  "tally": 4
+ },
+ "DELTA/207": {
+  "border": 3,
+  "business": 22,
+  "roads": "UDLDPAAU-D",
+  "seals": "A",
+  "tally": 2
+ },
+ "DELTA/211": {
+  "border": 1,
+  "business": 31,
+  "roads": "DAUCPRDALWRLRA-E",
+  "seals": "??",
+  "tally": 1
+ },
+ "DELTA/295": {
+  "border": 1,
+  "business": 91,
+  "roads": "LALCPAPAAPL-F",
+  "seals": "EKM",
+  "tally": 5
+ },
+ "DELTA/303": {
+  "border": 1,
+  "business": 11,
+  "roads": "CDUC-F",
+  "seals": "KR",
+  "tally": 1
+ },
+ "DELTA/307": {
+  "border": 3,
+  "business": 12,
+  "roads": "LUUPAUL-C",
+  "seals": "DX?",
+  "tally": 1
+ },
+ "DELTA/330": {
+  "border": 2,
+  "business": 23,
+  "roads": "DAUADPC-D",
+  "seals": "JQS",
+  "tally": 4
+ },
+ "DELTA/375": {
+  "border": 3,
+  "business": 32,
+  "roads": "LCDD-B",
+  "seals": "TX?",
+  "tally": 5
+ },
+ "DELTA/469": {
+  "border": 2,
+  "business": 33,
+  "roads": "CCRAWCDAAUDLPAWC-A",
+  "seals": "MO?",
+  "tally": 2
+ },
+ "DELTA/475": {
+  "border": 3,
+  "business": 22,
+  "roads": "CRAUAC-E",
+  "seals": "MO",
+  "tally": 7
+ },
+ "DELTA/572": {
+  "border": 4,
+  "business": 42,
+  "roads": "CLWCWLAWC-B",
+  "seals": "FSU",
+  "tally": 2
+ },
+ "DELTA/619": {
+  "border": 4,
+  "business": 41,
+  "roads": "CCUARDPRAWLWUU-C",
+  "seals": "HJ",
+  "tally": 3
+ },
+ "DELTA/670": {
+  "border": 4,
+  "business": 31,
+  "roads": "AARWRAUDLDWAAUWA-E",
+  "seals": "IV?",
+  "tally": 1
+ },
+ "DELTA/675": {
+  "border": 3,
+  "business": 21,
+  "roads": "ARDWAWL-F",
+  "seals": "FU",
+  "tally": 2
+ },
+ "DELTA/681": {
+  "border": 8,
+  "business": 32,
+  "roads": "LD-D",
+  "seals": "W?",
+  "tally": 1
+ },
+ "DELTA/744": {
+  "border": 8,
+  "business": 33,
+  "roads": "AWLWA-A",
+  "seals": "?",
+  "tally": 6
+ },
+ "DELTA/755": {
+  "border": 8,
+  "business": 11,
+  "roads": "UDCPAUPAAPCRPADA-F",
+  "seals": "PU",
+  "tally": 4
+ },
+ "DELTA/824": {
+  "border": 3,
+  "business": 23,
+  "roads": "LAAUDRA-C",
+  "seals": "FM",
+  "tally": 4
+ },
+ "DELTA/838": {
+  "border": 2,
+  "business": 22,
+  "roads": "DUUADDAPLD-B",
+  "seals": "GL",
+  "tally": 5
+ },
+ "DELTA/848": {
+  "border": 2,
+  "business": 91,
+  "roads": "RUAAA-E",
+  "seals": "OR",
+  "tally": 2
+ },
+ "DELTA/904": {
+  "border": 3,
+  "business": 12,
+  "roads": "CULDRLWALRAU-A",
+  "seals": "NX?",
+  "tally": 4
+ },
+ "DELTA/934": {
+  "border": 3,
+  "business": 42,
+  "roads": "DRWUARA-D",
+  "seals": "C",
+  "tally": 8
+ },
+ "EMBER/152": {
+  "border": 3,
+  "business": 21,
+  "roads": "DLPCRRCDWU-E",
+  "seals": "N??",
+  "tally": 2
+ },
+ "EMBER/159": {
+  "border": 4,
+  "business": 23,
+  "roads": "CUPRCCA-A",
+  "seals": "V?",
+  "tally": 4
+ },
+ "EMBER/170": {
+  "border": 4,
+  "business": 22,
+  "roads": "AA-C",
+  "seals": "SV",
+  "tally": 5
+ },
+ "EMBER/237": {
+  "border": 4,
+  "business": 42,
+  "roads": "CWRCWC-D",
+  "seals": "PQS",
+  "tally": 2
+ },
+ "EMBER/380": {
+  "border": 3,
+  "business": 32,
+  "roads": "DU-F",
+  "seals": "HLM",
+  "tally": 3
+ },
+ "EMBER/420": {
+  "border": 3,
+  "business": 33,
+  "roads": "DPURLAPRA-B",
+  "seals": "I",
+  "tally": 5
+ },
+ "EMBER/437": {
+  "border": 1,
+  "business": 31,
+  "roads": "LWAD-B",
+  "seals": "DR",
+  "tally": 0
+ },
+ "EMBER/450": {
+  "border": 1,
+  "business": 11,
+  "roads": "AURLWCRRAPD-C",
+  "seals": "J?",
+  "tally": 1
+ },
+ "EMBER/555": {
+  "border": 8,
+  "business": 12,
+  "roads": "LU-D",
+  "seals": "E?",
+  "tally": 1
+ },
+ "EMBER/558": {
+  "border": 8,
+  "business": 11,
+  "roads": "AWLLACWADW-F",
+  "seals": "FP",
+  "tally": 10
+ },
+ "EMBER/585": {
+  "border": 8,
+  "business": 41,
+  "roads": "LWCDLAWU-A",
+  "seals": "P?",
+  "tally": 7
+ },
+ "EMBER/590": {
+  "border": 3,
+  "business": 91,
+  "roads": "AUC-E",
+  "seals": "P?",
+  "tally": 8
+ },
+ "EMBER/616": {
+  "border": 1,
+  "business": 42,
+  "roads": "ULWUPCDD-F",
+  "seals": "G?",
+  "tally": 4
+ },
+ "EMBER/637": {
+  "border": 1,
+  "business": 21,
+  "roads": "C-B",
+  "seals": "H??",
+  "tally": 2
+ },
+ "EMBER/659": {
+  "border": 1,
+  "business": 23,
+  "roads": "A-C",
+  "seals": "?",
+  "tally": 6
+ },
+ "EMBER/681": {
+  "border": 3,
+  "business": 31,
+  "roads": "AULWCCUPUCL-A",
+  "seals": "CPX",
+  "tally": 3
+ },
+ "EMBER/683": {
+  "border": 2,
+  "business": 41,
+  "roads": "AAPCLPURDCWUWLL-E",
+  "seals": "Q?",
+  "tally": 7
+ },
+ "EMBER/756": {
+  "border": 2,
+  "business": 42,
+  "roads": "ALCLWDWDDCCCLD-D",
+  "seals": "NR?",
+  "tally": 1
+ },
+ "EMBER/819": {
+  "border": 2,
+  "business": 33,
+  "roads": "RWA-B",
+  "seals": "MQT",
+  "tally": 4
+ },
+ "EMBER/848": {
+  "border": 3,
+  "business": 32,
+  "roads": "DULPRCLCLLRD-E",
+  "seals": "CO",
+  "tally": 6
+ },
+ "EMBER/857": {
+  "border": 4,
+  "business": 91,
+  "roads": "WUDWLPWACPU-D",
+  "seals": "KRU",
+  "tally": 4
+ },
+ "EMBER/874": {
+  "border": 4,
+  "business": 12,
+  "roads": "DLUWWDULRPLARWC-F",
+  "seals": "I?",
+  "tally": 4
+ },
+ "EMBER/904": {
+  "border": 3,
+  "business": 22,
+  "roads": "CWLPCLACW-A",
+  "seals": "QX",
+  "tally": 3
+ },
+ "EMBER/918": {
+  "border": 3,
+  "business": 23,
+  "roads": "UDCALA-C",
+  "seals": "M",
+  "tally": 2
+ },
+ "FINCH/115": {
+  "border": 8,
+  "business": 21,
+  "roads": "A-F",
+  "seals": "KNQ",
+  "tally": 5
+ },
+ "FINCH/140": {
+  "border": 8,
+  "business": 41,
+  "roads": "DALARPA-C",
+  "seals": "E",
+  "tally": 4
+ },
+ "FINCH/143": {
+  "border": 3,
+  "business": 21,
+  "roads": "UPRAUWRA-E",
+  "seals": "BW",
+  "tally": 5
+ },
+ "FINCH/280": {
+  "border": 3,
+  "business": 91,
+  "roads": "ARD-B",
+  "seals": "JX",
+  "tally": 3
+ },
+ "FINCH/324": {
+  "border": 3,
+  "business": 23,
+  "roads": "ARAARPLAWWAD-D",
+  "seals": "O?",
+  "tally": 4
+ },
+ "FINCH/330": {
+  "border": 1,
+  "business": 33,
+  "roads": "RUPARA-A",
+  "seals": "OS",
+  "tally": 3
+ },
+ "FINCH/331": {
+  "border": 1,
+  "business": 33,
+  "roads": "CWUUUDAWDU-D",
+  "seals": "B",
+  "tally": 5
+ },
+ "FINCH/339": {
+  "border": 3,
+  "business": 22,
+  "roads": "DLCUUA-B",
+  "seals": "?",
+  "tally": 4
+ },
+ "FINCH/348": {
+  "border": 4,
+  "business": 91,
+  "roads": "DUADDWAUWDCUDWRCD-A",
+  "seals": "AVW",
+  "tally": 4
+ },
+ "FINCH/407": {
+  "border": 4,
+  "business": 31,
+  "roads": "L-E",
+  "seals": "EK",
+  "tally": 3
+ },
+ "FINCH/466": {
+  "border": 2,
+  "business": 11,
+  "roads": "LRLLUCC-F",
+  "seals": "SV",
+  "tally": 5
+ },
+ "FINCH/506": {
+  "border": 2,
+  "business": 31,
+  "roads": "CRDWACAA-C",
+  "seals": "HVW",
+  "tally": 2
+ },
+ "FINCH/544": {
+  "border": 3,
+  "business": 42,
+  "roads": "LARCWCWLCWL-E",
+  "seals": "CHP",
+  "tally": 5
+ },
+ "FINCH/547": {
+  "border": 1,
+  "business": 11,
+  "roads": "AWLP-C",
+  "seals": "FGH",
+  "tally": 6
+ },
+ "FINCH/576": {
+  "border": 3,
+  "business": 42,
+  "roads": "ACAPUCAWRPC-F",
+  "seals": "X",
+  "tally": 7
+ },
+ "FINCH/683": {
+  "border": 8,
+  "business": 32,
+  "roads": "URDPCCCALAR-A",
+  "seals": "H?",
+  "tally": 4
+ },
+ "FINCH/815": {
+  "border": 4,
+  "business": 11,
+  "roads": "DA-D",
+  "seals": "SV?",
+  "tally": 2
+ },
+ "FINCH/819": {
+  "border": 4,
+  "business": 12,
+  "roads": "CURCPDRWCLACPA-B",
+  "seals": "DO",
+  "tally": 3
+ },
+ "FINCH/841": {
+  "border": 4,
+  "business": 12,
+  "roads": "CC-C",
+  "seals": "AE",
+  "tally": 2
+ },
+ "FINCH/924": {
+  "border": 3,
+  "business": 33,
+  "roads": "CUPUWWDPCC-D",
+  "seals": "DJ",
+  "tally": 3
+ },
+ "FINCH/931": {
+  "border": 8,
+  "business": 31,
+  "roads": "RADCUWAUWU-F",
+  "seals": "C?",
+  "tally": 2
+ },
+ "FINCH/952": {
+  "border": 8,
+  "business": 22,
+  "roads": "ACLPC-E",
+  "seals": "EP",
+  "tally": 0
+ },
+ "FINCH/961": {
+  "border": 8,
+  "business": 31,
+  "roads": "APAWAPRWRADDC-B",
+  "seals": "K",
+  "tally": 8
+ },
+ "FINCH/962": {
+  "border": 3,
+  "business": 23,
+  "roads": "DPDCCUUWAWAPLARCAWD-A",
+  "seals": "??",
+  "tally": 4
+ },
+ "FLINT/115": {
+  "border": 1,
+  "business": 12,
+  "roads": "CAWURDRC-A",
+  "seals": "OP",
+  "tally": 4
+ },
+ "FLINT/146": {
+  "border": 1,
+  "business": 23,
+  "roads": "LWL-C",
+  "seals": "E",
+  "tally": 4
+ },
+ "FLINT/215": {
+  "border": 1,
+  "business": 22,
+  "roads": "PUR-E",
+  "seals": "N",
+  "tally": 9
+ },
+ "FLINT/238": {
+  "border": 3,
+  "business": 11,
+  "roads": "CCLALACCLR-D",
+  "seals": "??",
+  "tally": 7
+ },
+ "FLINT/239": {
+  "border": 8,
+  "business": 41,
+  "roads": "CCCUPAD-B",
+  "seals": "AI",
+  "tally": 4
+ },
+ "FLINT/324": {
+  "border": 8,
+  "business": 42,
+  "roads": "CRCWCD-F",
+  "seals": "P?",
+  "tally": 7
+ },
+ "FLINT/346": {
+  "border": 8,
+  "business": 32,
+  "roads": "DCLAWC-B",
+  "seals": "AE",
+  "tally": 3
+ },
+ "FLINT/357": {
+  "border": 3,
+  "business": 33,
+  "roads": "AU-F",
+  "seals": "KR",
+  "tally": 2
+ },
+ "FLINT/374": {
+  "border": 3,
+  "business": 21,
+  "roads": "UPAULC-A",
+  "seals": "H?",
+  "tally": 6
+ },
+ "FLINT/381": {
+  "border": 2,
+  "business": 22,
+  "roads": "RPDAWAWARUWWDRD-C",
+  "seals": "GX",
+  "tally": 4
+ },
+ "FLINT/382": {
+  "border": 2,
+  "business": 23,
+  "roads": "RRW-E",
+  "seals": "GM",
+  "tally": 3
+ },
+ "FLINT/453": {
+  "border": 2,
+  "business": 31,
+  "roads": "CPALAWDCLWLUA-D",
+  "seals": "M?",
+  "tally": 5
+ },
+ "FLINT/463": {
+  "border": 4,
+  "business": 91,
+  "roads": "CWAWDCU-A",
+  "seals": "CM?",
+  "tally": 3
+ },
+ "FLINT/688": {
+  "border": 4,
+  "business": 32,
+  "roads": "CUPRWC-E",
+  "seals": "Q?",
+  "tally": 7
+ },
+ "FLINT/804": {
+  "border": 4,
+  "business": 33,
+  "roads": "ADPCD-B",
+  "seals": "BX",
+  "tally": 1
+ },
+ "FLINT/807": {
+  "border": 3,
+  "business": 31,
+  "roads": "LC-C",
+  "seals": "??",
+  "tally": 5
+ },
+ "FLINT/820": {
+  "border": 3,
+  "business": 42,
+  "roads": "PDUWWUDPURCLC-D",
+  "seals": "V",
+  "tally": 4
+ },
+ "FLINT/859": {
+  "border": 3,
+  "business": 41,
+  "roads": "CW-F",
+  "seals": "DG",
+  "tally": 1
+ },
+ "FLINT/892": {
+  "border": 3,
+  "business": 11,
+  "roads": "UCPDRWCAAUC-D",
+  "seals": "LR",
+  "tally": 3
+ },
+ "FLINT/902": {
+  "border": 8,
+  "business": 12,
+  "roads": "ARUWAAADR-A",
+  "seals": "T??",
+  "tally": 7
+ },
+ "FLINT/924": {
+  "border": 1,
+  "business": 33,
+  "roads": "CPLCRWDWCUCD-E",
+  "seals": "HO",
+  "tally": 3
+ },
+ "FLINT/935": {
+  "border": 1,
+  "business": 31,
+  "roads": "ACCLAWCRALARWLCR-B",
+  "seals": "X",
+  "tally": 5
+ },
+ "FLINT/943": {
+  "border": 1,
+  "business": 21,
+  "roads": "ACCWAL-C",
+  "seals": "U",
+  "tally": 7
+ },
+ "FLINT/995": {
+  "border": 3,
+  "business": 91,
+  "roads": "AA-F",
+  "seals": "O?",
+  "tally": 9
+ },
+ "GLEN/144": {
+  "border": 2,
+  "business": 31,
+  "roads": "AACPRLDCCDPCRC-A",
+  "seals": "?",
+  "tally": 2
+ },
+ "GLEN/166": {
+  "border": 2,
+  "business": 32,
+  "roads": "ALAWA-D",
+  "seals": "A?",
+  "tally": 3
+ },
+ "GLEN/202": {
+  "border": 2,
+  "business": 11,
+  "roads": "LRWL-E",
+  "seals": "JQ",
+  "tally": 9
+ },
+ "GLEN/220": {
+  "border": 3,
+  "business": 33,
+  "roads": "UWAAACRPALLWLA-C",
+  "seals": "CHQ",
+  "tally": 6
+ },
+ "GLEN/257": {
+  "border": 8,
+  "business": 22,
+  "roads": "CCRCAWRAULPRLPC-B",
+  "seals": "PW",
+  "tally": 7
+ },
+ "GLEN/290": {
+  "border": 8,
+  "business": 23,
+  "roads": "UCDC-F",
+  "seals": "AW?",
+  "tally": 3
+ },
+ "GLEN/299": {
+  "border": 8,
+  "business": 21,
+  "roads": "ACUPAWCAPAU-B",
+  "seals": "PS",
+  "tally": 3
+ },
+ "GLEN/378": {
+  "border": 3,
+  "business": 42,
+  "roads": "LCUWA-F",
+  "seals": "DS",
+  "tally": 4
+ },
+ "GLEN/383": {
+  "border": 4,
+  "business": 41,
+  "roads": "CDPA-E",
+  "seals": "U?",
+  "tally": 2
+ },
+ "GLEN/468": {
+  "border": 4,
+  "business": 42,
+  "roads": "CPL-C",
+  "seals": "H?",
+  "tally": 6
+ },
+ "GLEN/481": {
+  "border": 4,
+  "business": 12,
+  "roads": "DPUCWDWCC-A",
+  "seals": "AU",
+  "tally": 5
+ },
+ "GLEN/485": {
+  "border": 1,
+  "business": 91,
+  "roads": "AUCPWADWAPCAWDA-D",
+  "seals": "H?",
+  "tally": 1
+ },
+ "GLEN/486": {
+  "border": 3,
+  "business": 11,
+  "roads": "DWDRARA-E",
+  "seals": "SW",
+  "tally": 4
+ },
+ "GLEN/494": {
+  "border": 3,
+  "business": 23,
+  "roads": "ARAPAAUU-F",
+  "seals": "E??",
+  "tally": 3
+ },
+ "GLEN/563": {
+  "border": 3,
+  "business": 22,
+  "roads": "ACPRAADUA-A",
+  "seals": "W?",
+  "tally": 2
+ },
+ "GLEN/594": {
+  "border": 1,
+  "business": 33,
+  "roads": "AAPRAC-C",
+  "seals": "FM",
+  "tally": 4
+ },
+ "GLEN/609": {
+  "border": 8,
+  "business": 91,
+  "roads": "AWDCPRUUPARDPLARLD-B",
+  "seals": "F",
+  "tally": 3
+ },
+ "GLEN/796": {
+  "border": 8,
+  "business": 32,
+  "roads": "UDWALAALU-D",
+  "seals": "BCL",
+  "tally": 2
+ },
+ "GLEN/806": {
+  "border": 8,
+  "business": 31,
+  "roads": "UWRR-F",
+  "seals": "L?",
+  "tally": 5
+ },
+ "GLEN/812": {
+  "border": 3,
+  "business": 41,
+  "roads": "DLAU-B",
+  "seals": "EH?",
+  "tally": 4
+ },
+ "GLEN/880": {
+  "border": 2,
+  "business": 21,
+  "roads": "CRWCPRADWUWDUPRDW-A",
+  "seals": "DV",
+  "tally": 4
+ },
+ "GLEN/902": {
+  "border": 2,
+  "business": 42,
+  "roads": "CRLC-C",
+  "seals": "??",
+  "tally": 3
+ },
+ "GLEN/952": {
+  "border": 2,
+  "business": 12,
+  "roads": "CRCWACL-E",
+  "seals": "IU?",
+  "tally": 4
+ },
+ "GLEN/996": {
+  "border": 3,
+  "business": 11,
+  "roads": "CP-D",
+  "seals": "DVX",
+  "tally": 1
+ },
+ "HERON/177": {
+  "border": 1,
+  "business": 42,
+  "roads": "AA-B",
+  "seals": "E?",
+  "tally": 4
+ },
+ "HERON/182": {
+  "border": 1,
+  "business": 41,
+  "roads": "LWC-D",
+  "seals": "K",
+  "tally": 4
+ },
+ "HERON/200": {
+  "border": 1,
+  "business": 22,
+  "roads": "CAWWARDPLLUC-E",
+  "seals": "ET?",
+  "tally": 2
+ },
+ "HERON/270": {
+  "border": 3,
+  "business": 23,
+  "roads": "RLADCAPCAWACR-F",
+  "seals": "BW?",
+  "tally": 3
+ },
+ "HERON/305": {
+  "border": 4,
+  "business": 11,
+  "roads": "ADDAUUWC-A",
+  "seals": "V",
+  "tally": 4
+ },
+ "HERON/321": {
+  "border": 4,
+  "business": 12,
+  "roads": "AWCUAAL-C",
+  "seals": "P",
+  "tally": 4
+ },
+ "HERON/426": {
+  "border": 4,
+  "business": 91,
+  "roads": "DAULUDAC-B",
+  "seals": "W",
+  "tally": 4
+ },
+ "HERON/429": {
+  "border": 8,
+  "business": 21,
+  "roads": "CACCUAWLRACCWA-D",
+  "seals": "A?",
+  "tally": 4
+ },
+ "HERON/462": {
+  "border": 3,
+  "business": 33,
+  "roads": "CURDWAWRL-C",
+  "seals": "B",
+  "tally": 5
+ },
+ "HERON/468": {
+  "border": 3,
+  "business": 32,
+  "roads": "CWLRRRLADCPLRWLURDU-A",
+  "seals": "CLX",
+  "tally": 2
+ },
+ "HERON/474": {
+  "border": 3,
+  "business": 31,
+  "roads": "APLLA-E",
+  "seals": "C??",
+  "tally": 2
+ },
+ "HERON/528": {
+  "border": 2,
+  "business": 12,
+  "roads": "LPDDRARU-F",
+  "seals": "FN?",
+  "tally": 5
+ },
+ "HERON/532": {
+  "border": 8,
+  "business": 23,
+  "roads": "ULCLLLWCWCWAWA-F",
+  "seals": "T?",
+  "tally": 1
+ },
+ "HERON/534": {
+  "border": 8,
+  "business": 22,
+  "roads": "CD-B",
+  "seals": "Q?",
+  "tally": 1
+ },
+ "HERON/584": {
+  "border": 8,
+  "business": 11,
+  "roads": "UC-A",
+  "seals": "IS",
+  "tally": 3
+ },
+ "HERON/604": {
+  "border": 3,
+  "business": 33,
+  "roads": "RR-C",
+  "seals": "D?",
+  "tally": 6
+ },
+ "HERON/725": {
+  "border": 2,
+  "business": 41,
+  "roads": "RCACDLPLLUC-D",
+  "seals": "?",
+  "tally": 5
+ },
+ "HERON/728": {
+  "border": 2,
+  "business": 21,
+  "roads": "DWCCRCRAC-E",
+  "seals": "?",
+  "tally": 2
+ },
+ "HERON/742": {
+  "border": 2,
+  "business": 42,
+  "roads": "ARCWCCLPCL-E",
+  "seals": "RV",
+  "tally": 4
+ },
+ "HERON/786": {
+  "border": 4,
+  "business": 91,
+  "roads": "AR-C",
+  "seals": "KPQ",
+  "tally": 5
+ },
+ "HERON/843": {
+  "border": 1,
+  "business": 31,
+  "roads": "AD-D",
+  "seals": "EP",
+  "tally": 5
+ },
+ "HERON/849": {
+  "border": 1,
+  "business": 32,
+  "roads": "UCPLCA-B",
+  "seals": "A?",
+  "tally": 4
+ },
+ "HERON/867": {
+  "border": 1,
+  "business": 12,
+  "roads": "RLWRPCCR-F",
+  "seals": "N?",
+  "tally": 2
+ },
+ "HERON/961": {
+  "border": 3,
+  "business": 22,
+  "roads": "CWRC-A",
+  "seals": "PS",
+  "tally": 5
+ },
+ "IONA/102": {
+  "border": 1,
+  "business": 23,
+  "roads": "ARWPACUPRDR-E",
+  "seals": "F?",
+  "tally": 3
+ },
+ "IONA/126": {
+  "border": 3,
+  "business": 22,
+  "roads": "LRWR-B",
+  "seals": "J?",
+  "tally": 2
+ },
+ "IONA/148": {
+  "border": 3,
+  "business": 21,
+  "roads": "AAUCAWCAA-F",
+  "seals": "T?",
+  "tally": 3
+ },
+ "IONA/179": {
+  "border": 8,
+  "business": 42,
+  "roads": "ALAAPRCLWALR-A",
+  "seals": "AN",
+  "tally": 0
+ },
+ "IONA/227": {
+  "border": 2,
+  "business": 11,
+  "roads": "AAWD-C",
+  "seals": "E?",
+  "tally": 4
+ },
+ "IONA/238": {
+  "border": 4,
+  "business": 12,
+  "roads": "L-D",
+  "seals": "KQ",
+  "tally": 6
+ },
+ "IONA/251": {
+  "border": 4,
+  "business": 31,
+  "roads": "LCPUA-A",
+  "seals": "VX",
+  "tally": 2
+ },
+ "IONA/279": {
+  "border": 2,
+  "business": 32,
+  "roads": "UDDCWL-F",
+  "seals": "M",
+  "tally": 8
+ },
+ "IONA/296": {
+  "border": 3,
+  "business": 33,
+  "roads": "RCWCPDAUAD-B",
+  "seals": "BFI",
+  "tally": 5
+ },
+ "IONA/358": {
+  "border": 1,
+  "business": 41,
+  "roads": "-D",
+  "seals": "I?",
+  "tally": 5
+ },
+ "IONA/363": {
+  "border": 1,
+  "business": 91,
+  "roads": "RWLCDUALWAPUR-C",
+  "seals": "M?",
+  "tally": 1
+ },
+ "IONA/417": {
+  "border": 8,
+  "business": 22,
+  "roads": "R-E",
+  "seals": "GJ",
+  "tally": 8
+ },
+ "IONA/440": {
+  "border": 4,
+  "business": 23,
+  "roads": "AURWLUURDURWDDWLDC-B",
+  "seals": "BX",
+  "tally": 6
+ },
+ "IONA/441": {
+  "border": 2,
+  "business": 21,
+  "roads": "CUACPCDUCPDDWLCC-A",
+  "seals": "GR?",
+  "tally": 1
+ },
+ "IONA/464": {
+  "border": 3,
+  "business": 42,
+  "roads": "URWDAWRUAARA-D",
+  "seals": "HQ",
+  "tally": 3
+ },
+ "IONA/556": {
+  "border": 3,
+  "business": 31,
+  "roads": "AR-C",
+  "seals": "JR",
+  "tally": 6
+ },
+ "IONA/594": {
+  "border": 3,
+  "business": 32,
+  "roads": "RADAPUACRL-F",
+  "seals": "L?",
+  "tally": 6
+ },
+ "IONA/630": {
+  "border": 1,
+  "business": 11,
+  "roads": "AWL-E",
+  "seals": "QU",
+  "tally": 3
+ },
+ "IONA/734": {
+  "border": 8,
+  "business": 12,
+  "roads": "L-A",
+  "seals": "A??",
+  "tally": 4
+ },
+ "IONA/772": {
+  "border": 4,
+  "business": 33,
+  "roads": "UACPADLUC-E",
+  "seals": "W",
+  "tally": 6
+ },
+ "IONA/825": {
+  "border": 4,
+  "business": 91,
+  "roads": "CAUCWURDLCDRDAC-D",
+  "seals": "IJN",
+  "tally": 5
+ },
+ "IONA/891": {
+  "border": 3,
+  "business": 41,
+  "roads": "LACUCURADADD-C",
+  "seals": "C?",
+  "tally": 6
+ },
+ "IONA/903": {
+  "border": 2,
+  "business": 22,
+  "roads": "CDALUCADCCU-B",
+  "seals": "B",
+  "tally": 3
+ },
+ "IONA/974": {
+  "border": 1,
+  "business": 21,
+  "roads": "CCWUWC-F",
+  "seals": "GJS",
+  "tally": 7
+ },
+ "IRIS/105": {
+  "border": 3,
+  "business": 33,
+  "roads": "LULARADPA-E",
+  "seals": "LN",
+  "tally": 4
+ },
+ "IRIS/127": {
+  "border": 3,
+  "business": 32,
+  "roads": "APRLCWCPAD-A",
+  "seals": "KT?",
+  "tally": 6
+ },
+ "IRIS/128": {
+  "border": 1,
+  "business": 33,
+  "roads": "ALPAWLAUCRWRL-D",
+  "seals": "IV?",
+  "tally": 4
+ },
+ "IRIS/203": {
+  "border": 1,
+  "business": 31,
+  "roads": "LWL-B",
+  "seals": "J?",
+  "tally": 5
+ },
+ "IRIS/225": {
+  "border": 2,
+  "business": 22,
+  "roads": "CCRCRWCLWALAR-C",
+  "seals": "FX",
+  "tally": 6
+ },
+ "IRIS/322": {
+  "border": 2,
+  "business": 22,
+  "roads": "LALL-F",
+  "seals": "S?",
+  "tally": 1
+ },
+ "IRIS/343": {
+  "border": 2,
+  "business": 11,
+  "roads": "CALWCCCLC-A",
+  "seals": "CN",
+  "tally": 2
+ },
+ "IRIS/421": {
+  "border": 8,
+  "business": 21,
+  "roads": "CPDPRLDDL-C",
+  "seals": "BN",
+  "tally": 2
+ },
+ "IRIS/455": {
+  "border": 3,
+  "business": 91,
+  "roads": "ULURA-D",
+  "seals": "FS",
+  "tally": 3
+ },
+ "IRIS/463": {
+  "border": 3,
+  "business": 41,
+  "roads": "UDURCL-B",
+  "seals": "A?",
+  "tally": 5
+ },
+ "IRIS/526": {
+  "border": 2,
+  "business": 42,
+  "roads": "RADRWCWPUUPDC-F",
+  "seals": "F?",
+  "tally": 4
+ },
+ "IRIS/534": {
+  "border": 3,
+  "business": 91,
+  "roads": "UWUCWADRD-E",
+  "seals": "D",
+  "tally": 1
+ },
+ "IRIS/555": {
+  "border": 4,
+  "business": 11,
+  "roads": "RWR-A",
+  "seals": "H",
+  "tally": 3
+ },
+ "IRIS/563": {
+  "border": 1,
+  "business": 12,
+  "roads": "RPLWAAPDLCLURAPL-F",
+  "seals": "?",
+  "tally": 3
+ },
+ "IRIS/589": {
+  "border": 4,
+  "business": 12,
+  "roads": "LRAC-C",
+  "seals": "O?",
+  "tally": 8
+ },
+ "IRIS/600": {
+  "border": 1,
+  "business": 23,
+  "roads": "CC-D",
+  "seals": "?",
+  "tally": 8
+ },
+ "IRIS/601": {
+  "border": 8,
+  "business": 32,
+  "roads": "CLCL-E",
+  "seals": "RT",
+  "tally": 0
+ },
+ "IRIS/652": {
+  "border": 3,
+  "business": 32,
+  "roads": "APRALPRPLPAAPLRRCAWR-B",
+  "seals": "EN",
+  "tally": 2
+ },
+ "IRIS/842": {
+  "border": 8,
+  "business": 21,
+  "roads": "LPAWLR-A",
+  "seals": "CW",
+  "tally": 7
+ },
+ "IRIS/850": {
+  "border": 8,
+  "business": 41,
+  "roads": "LUDULDWCCDWU-C",
+  "seals": "IL",
+  "tally": 5
+ },
+ "IRIS/865": {
+  "border": 4,
+  "business": 23,
+  "roads": "DRLRALPL-B",
+  "seals": "BCO",
+  "tally": 5
+ },
+ "IRIS/901": {
+  "border": 3,
+  "business": 31,
+  "roads": "CULPLUCDDLCWURC-E",
+  "seals": "N?",
+  "tally": 5
+ },
+ "IRIS/920": {
+  "border": 3,
+  "business": 33,
+  "roads": "CC-D",
+  "seals": "AB",
+  "tally": 5
+ },
+ "IRIS/952": {
+  "border": 4,
+  "business": 22,
+  "roads": "ARCAPRALLAAWLRA-F",
+  "seals": "I",
+  "tally": 5
+ },
+ "JUNO/121": {
+  "border": 8,
+  "business": 31,
+  "roads": "UPRUWCWUPCCL-D",
+  "seals": "PQ?",
+  "tally": 4
+ },
+ "JUNO/130": {
+  "border": 2,
+  "business": 33,
+  "roads": "CWDDCL-B",
+  "seals": "HO",
+  "tally": 4
+ },
+ "JUNO/164": {
+  "border": 3,
+  "business": 12,
+  "roads": "LC-C",
+  "seals": "K?",
+  "tally": 5
+ },
+ "JUNO/165": {
+  "border": 3,
+  "business": 11,
+  "roads": "RDDRULCWLCDU-F",
+  "seals": "DQ",
+  "tally": 2
+ },
+ "JUNO/172": {
+  "border": 1,
+  "business": 42,
+  "roads": "LCWLR-E",
+  "seals": "I??",
+  "tally": 2
+ },
+ "JUNO/197": {
+  "border": 4,
+  "business": 21,
+  "roads": "CUPWCRWCULWRDD-A",
+  "seals": "FT",
+  "tally": 0
+ },
+ "JUNO/211": {
+  "border": 8,
+  "business": 23,
+  "roads": "ADDWACACWRCURRLCWDU-F",
+  "seals": "NS?",
+  "tally": 7
+ },
+ "JUNO/283": {
+  "border": 3,
+  "business": 22,
+  "roads": "CDLPCWLUWDRC-A",
+  "seals": "O",
+  "tally": 3
+ },
+ "JUNO/286": {
+  "border": 4,
+  "business": 91,
+  "roads": "CLWDUPCALPA-B",
+  "seals": "B",
+  "tally": 3
+ },
+ "JUNO/291": {
+  "border": 3,
+  "business": 32,
+  "roads": "RLCU-E",
+  "seals": "MU",
+  "tally": 9
+ },
+ "JUNO/340": {
+  "border": 3,
+  "business": 41,
+  "roads": "LA-D",
+  "seals": "P",
+  "tally": 4
+ },
+ "JUNO/357": {
+  "border": 1,
+  "business": 31,
+  "roads": "ARAUCWDLLAUPL-C",
+  "seals": "??",
+  "tally": 5
+ },
+ "JUNO/378": {
+  "border": 1,
+  "business": 22,
+  "roads": "AAWC-D",
+  "seals": "G?",
+  "tally": 6
+ },
+ "JUNO/490": {
+  "border": 8,
+  "business": 23,
+  "roads": "AWUCRUCAAU-E",
+  "seals": "F?",
+  "tally": 5
+ },
+ "JUNO/541": {
+  "border": 4,
+  "business": 11,
+  "roads": "DC-C",
+  "seals": "PS?",
+  "tally": 5
+ },
+ "JUNO/568": {
+  "border": 2,
+  "business": 42,
+  "roads": "UCDAWCRWDWA-A",
+  "seals": "DHK",
+  "tally": 5
+ },
+ "JUNO/585": {
+  "border": 8,
+  "business": 21,
+  "roads": "RWDPCAA-F",
+  "seals": "ENP",
+  "tally": 4
+ },
+ "JUNO/625": {
+  "border": 3,
+  "business": 91,
+  "roads": "RLPCPWRPWA-B",
+  "seals": "DV",
+  "tally": 5
+ },
+ "JUNO/672": {
+  "border": 1,
+  "business": 12,
+  "roads": "CPRLDWA-B",
+  "seals": "NX",
+  "tally": 6
+ },
+ "JUNO/710": {
+  "border": 2,
+  "business": 32,
+  "roads": "ULLWDWAUWDWRR-D",
+  "seals": "AE?",
+  "tally": 3
+ },
+ "JUNO/808": {
+  "border": 4,
+  "business": 41,
+  "roads": "URADLAUR-A",
+  "seals": "GHK",
+  "tally": 4
+ },
+ "JUNO/820": {
+  "border": 3,
+  "business": 33,
+  "roads": "RPDALUA-C",
+  "seals": "LT",
+  "tally": 7
+ },
+ "JUNO/908": {
+  "border": 2,
+  "business": 31,
+  "roads": "LL-E",
+  "seals": "DK?",
+  "tally": 6
+ },
+ "JUNO/988": {
+  "border": 3,
+  "business": 23,
+  "roads": "CWRRRC-F",
+  "seals": "?",
+  "tally": 4
+ },
+ "KESTREL/109": {
+  "border": 3,
+  "business": 12,
+  "roads": "CAAPUPACLAWCCACPCC-B",
+  "seals": "A?",
+  "tally": 5
+ },
+ "KESTREL/118": {
+  "border": 8,
+  "business": 11,
+  "roads": "ULCPLD-D",
+  "seals": "DPR",
+  "tally": 8
+ },
+ "KESTREL/149": {
+  "border": 8,
+  "business": 21,
+  "roads": "DRCDLUCCPRWRPC-E",
+  "seals": "GT",
+  "tally": 6
+ },
+ "KESTREL/157": {
+  "border": 4,
+  "business": 91,
+  "roads": "DC-F",
+  "seals": "QV?",
+  "tally": 2
+ },
+ "KESTREL/161": {
+  "border": 3,
+  "business": 31,
+  "roads": "UPURLRCUAPCPD-A",
+  "seals": "SV",
+  "tally": 3
+ },
+ "KESTREL/291": {
+  "border": 2,
+  "business": 42,
+  "roads": "CLUAPRDADLWUDL-C",
+  "seals": "CSX",
+  "tally": 8
+ },
+ "KESTREL/333": {
+  "border": 3,
+  "business": 41,
+  "roads": "RC-A",
+  "seals": "E",
+  "tally": 5
+ },
+ "KESTREL/371": {
+  "border": 4,
+  "business": 23,
+  "roads": "ARCRADR-F",
+  "seals": "JV",
+  "tally": 1
+ },
+ "KESTREL/395": {
+  "border": 8,
+  "business": 32,
+  "roads": "UAPUDWARLLDCPRURPC-E",
+  "seals": "B?",
+  "tally": 7
+ },
+ "KESTREL/404": {
+  "border": 1,
+  "business": 22,
+  "roads": "UWADWRAWLADW-C",
+  "seals": "DR",
+  "tally": 7
+ },
+ "KESTREL/434": {
+  "border": 4,
+  "business": 33,
+  "roads": "DUCA-B",
+  "seals": "AW",
+  "tally": 5
+ },
+ "KESTREL/435": {
+  "border": 3,
+  "business": 21,
+  "roads": "CWUALWC-D",
+  "seals": "MT",
+  "tally": 5
+ },
+ "KESTREL/461": {
+  "border": 1,
+  "business": 91,
+  "roads": "CA-F",
+  "seals": "S??",
+  "tally": 0
+ },
+ "KESTREL/524": {
+  "border": 4,
+  "business": 41,
+  "roads": "CCACAPPCPAPLURDA-E",
+  "seals": "?",
+  "tally": 4
+ },
+ "KESTREL/585": {
+  "border": 2,
+  "business": 11,
+  "roads": "CW-C",
+  "seals": "BES",
+  "tally": 4
+ },
+ "KESTREL/600": {
+  "border": 3,
+  "business": 32,
+  "roads": "CAWALCPLA-D",
+  "seals": "NRT",
+  "tally": 3
+ },
+ "KESTREL/616": {
+  "border": 1,
+  "business": 23,
+  "roads": "DDCALWCWAR-B",
+  "seals": "EP",
+  "tally": 7
+ },
+ "KESTREL/620": {
+  "border": 2,
+  "business": 12,
+  "roads": "AUWRWULDUA-A",
+  "seals": "HP",
+  "tally": 5
+ },
+ "KESTREL/706": {
+  "border": 3,
+  "business": 22,
+  "roads": "AWRWUACWARPCAWUCLU-B",
+  "seals": "F?",
+  "tally": 4
+ },
+ "KESTREL/730": {
+  "border": 1,
+  "business": 33,
+  "roads": "AR-C",
+  "seals": "?",
+  "tally": 6
+ },
+ "KESTREL/827": {
+  "border": 8,
+  "business": 42,
+  "roads": "DDCAARWA-D",
+  "seals": "BW",
+  "tally": 5
+ },
+ "KESTREL/849": {
+  "border": 4,
+  "business": 21,
+  "roads": "CRUARUC-E",
+  "seals": "?",
+  "tally": 6
+ },
+ "KESTREL/879": {
+  "border": 8,
+  "business": 31,
+  "roads": "LUCWU-A",
+  "seals": "S?",
+  "tally": 2
+ },
+ "KESTREL/882": {
+  "border": 3,
+  "business": 11,
+  "roads": "CDWDRCLDADD-F",
+  "seals": "JN",
+  "tally": 3
+ },
+ "LARCH/156": {
+  "border": 3,
+  "business": 22,
+  "roads": "RPLCWRCWRLRWC-B",
+  "seals": "R",
+  "tally": 6
+ },
+ "LARCH/187": {
+  "border": 3,
+  "business": 23,
+  "roads": "LPCLR-C",
+  "seals": "P?",
+  "tally": 3
+ },
+ "LARCH/190": {
+  "border": 1,
+  "business": 42,
+  "roads": "UADC-A",
+  "seals": "V",
+  "tally": 2
+ },
+ "LARCH/208": {
+  "border": 2,
+  "business": 41,
+  "roads": "DCWA-E",
+  "seals": "FL?",
+  "tally": 6
+ },
+ "LARCH/236": {
+  "border": 2,
+  "business": 33,
+  "roads": "ACWC-D",
+  "seals": "K?",
+  "tally": 8
+ },
+ "LARCH/239": {
+  "border": 8,
+  "business": 12,
+  "roads": "ULC-F",
+  "seals": "BK",
+  "tally": 3
+ },
+ "LARCH/264": {
+  "border": 4,
+  "business": 91,
+  "roads": "UWUCWUDPRUWDWCPCDU-B",
+  "seals": "BEI",
+  "tally": 5
+ },
+ "LARCH/270": {
+  "border": 1,
+  "business": 31,
+  "roads": "CR-C",
+  "seals": "F",
+  "tally": 9
+ },
+ "LARCH/320": {
+  "border": 3,
+  "business": 21,
+  "roads": "CRALDDLC-F",
+  "seals": "AK?",
+  "tally": 3
+ },
+ "LARCH/362": {
+  "border": 4,
+  "business": 32,
+  "roads": "LRAWDAALALC-D",
+  "seals": "G?",
+  "tally": 2
+ },
+ "LARCH/439": {
+  "border": 8,
+  "business": 11,
+  "roads": "LPCUPAAUDCL-A",
+  "seals": "KW",
+  "tally": 7
+ },
+ "LARCH/441": {
+  "border": 8,
+  "business": 22,
+  "roads": "AR-E",
+  "seals": "AB?",
+  "tally": 6
+ },
+ "LARCH/450": {
+  "border": 2,
+  "business": 41,
+  "roads": "CRDDWUU-E",
+  "seals": "A",
+  "tally": 4
+ },
+ "LARCH/465": {
+  "border": 3,
+  "business": 91,
+  "roads": "CRCCUDC-A",
+  "seals": "J?",
+  "tally": 2
+ },
+ "LARCH/466": {
+  "border": 1,
+  "business": 23,
+  "roads": "UCDWC-C",
+  "seals": "K?",
+  "tally": 4
+ },
+ "LARCH/482": {
+  "border": 3,
+  "business": 12,
+  "roads": "DWCPWCWUPAU-F",
+  "seals": "H?",
+  "tally": 4
+ },
+ "LARCH/535": {
+  "border": 4,
+  "business": 31,
+  "roads": "DAPRCDUD-B",
+  "seals": "S",
+  "tally": 4
+ },
+ "LARCH/631": {
+  "border": 8,
+  "business": 33,
+  "roads": "UPARPAAC-D",
+  "seals": "HQ?",
+  "tally": 5
+ },
+ "LARCH/662": {
+  "border": 2,
+  "business": 42,
+  "roads": "RDUARLWU-F",
+  "seals": "DGP",
+  "tally": 6
+ },
+ "LARCH/669": {
+  "border": 1,
+  "business": 21,
+  "roads": "L-B",
+  "seals": "R?",
+  "tally": 5
+ },
+ "LARCH/793": {
+  "border": 1,
+  "business": 11,
+  "roads": "CLCUDWALRAD-C",
+  "seals": "MU",
+  "tally": 4
+ },
+ "LARCH/873": {
+  "border": 3,
+  "business": 32,
+  "roads": "RUCWAWRRLCPACWD-E",
+  "seals": "?",
+  "tally": 2
+ },
+ "LARCH/933": {
+  "border": 4,
+  "business": 12,
+  "roads": "CLCWLADLWA-A",
+  "seals": "L?",
+  "tally": 6
+ },
+ "LARCH/951": {
+  "border": 3,
+  "business": 41,
+  "roads": "AAUCRR-D",
+  "seals": "NS",
+  "tally": 6
+ },
+ "LYNX/103": {
+  "border": 3,
+  "business": 12,
+  "roads": "LCAA-B",
+  "seals": "OX",
+  "tally": 4
+ },
+ "LYNX/203": {
+  "border": 1,
+  "business": 11,
+  "roads": "CADDWAAURC-C",
+  "seals": "FT",
+  "tally": 2
+ },
+ "LYNX/206": {
+  "border": 1,
+  "business": 91,
+  "roads": "RWDWAU-E",
+  "seals": "??",
+  "tally": 6
+ },
+ "LYNX/207": {
+  "border": 3,
+  "business": 12,
+  "roads": "UCAPCAWCWDLUCPLRPRAL-F",
+  "seals": "AM",
+  "tally": 6
+ },
+ "LYNX/248": {
+  "border": 3,
+  "business": 41,
+  "roads": "URCDWC-D",
+  "seals": "K?",
+  "tally": 2
+ },
+ "LYNX/273": {
+  "border": 3,
+  "business": 41,
+  "roads": "ALA-A",
+  "seals": "N",
+  "tally": 5
+ },
+ "LYNX/296": {
+  "border": 8,
+  "business": 42,
+  "roads": "CACCARWLCWUUU-E",
+  "seals": "CPT",
+  "tally": 2
+ },
+ "LYNX/367": {
+  "border": 8,
+  "business": 32,
+  "roads": "DWDPWCDAUDLCU-C",
+  "seals": "GQT",
+  "tally": 5
+ },
+ "LYNX/371": {
+  "border": 1,
+  "business": 21,
+  "roads": "DA-D",
+  "seals": "RU",
+  "tally": 3
+ },
+ "LYNX/476": {
+  "border": 4,
+  "business": 22,
+  "roads": "CUADCPC-F",
+  "seals": "GR",
+  "tally": 8
+ },
+ "LYNX/497": {
+  "border": 1,
+  "business": 23,
+  "roads": "PCWRLLRAUPDA-A",
+  "seals": "O",
+  "tally": 6
+ },
+ "LYNX/512": {
+  "border": 2,
+  "business": 11,
+  "roads": "ACWUWDLC-B",
+  "seals": "?",
+  "tally": 7
+ },
+ "LYNX/514": {
+  "border": 4,
+  "business": 31,
+  "roads": "L-A",
+  "seals": "I",
+  "tally": 3
+ },
+ "LYNX/584": {
+  "border": 4,
+  "business": 33,
+  "roads": "AUWDWUUCDCDRU-B",
+  "seals": "BOX",
+  "tally": 3
+ },
+ "LYNX/620": {
+  "border": 4,
+  "business": 32,
+  "roads": "CPUPACPRWCULCR-F",
+  "seals": "CR?",
+  "tally": 3
+ },
+ "LYNX/627": {
+  "border": 3,
+  "business": 91,
+  "roads": "LPDA-E",
+  "seals": "O?",
+  "tally": 6
+ },
+ "LYNX/657": {
+  "border": 3,
+  "business": 11,
+  "roads": "AWCUAWCWARWDWCUWA-D",
+  "seals": "CDN",
+  "tally": 7
+ },
+ "LYNX/711": {
+  "border": 2,
+  "business": 33,
+  "roads": "DCRLCCRDAD-C",
+  "seals": "KU",
+  "tally": 3
+ },
+ "LYNX/785": {
+  "border": 3,
+  "business": 12,
+  "roads": "DDURDRRARPL-E",
+  "seals": "H?",
+  "tally": 4
+ },
+ "LYNX/838": {
+  "border": 2,
+  "business": 33,
+  "roads": "APURAAPRC-B",
+  "seals": "BHM",
+  "tally": 7
+ },
+ "LYNX/867": {
+  "border": 8,
+  "business": 22,
+  "roads": "RA-D",
+  "seals": "E?",
+  "tally": 2
+ },
+ "LYNX/875": {
+  "border": 1,
+  "business": 23,
+  "roads": "LWRWAPWLCR-A",
+  "seals": "F?",
+  "tally": 5
+ },
+ "LYNX/902": {
+  "border": 8,
+  "business": 42,
+  "roads": "LPACLCAARAUWA-C",
+  "seals": "N",
+  "tally": 2
+ },
+ "LYNX/915": {
+  "border": 1,
+  "business": 42,
+  "roads": "L-F",
+  "seals": "GOW",
+  "tally": 0
+ },
+ "MICA/141": {
+  "border": 3,
+  "business": 41,
+  "roads": "AWARPCWRCWRWL-B",
+  "seals": "GQ",
+  "tally": 6
+ },
+ "MICA/157": {
+  "border": 8,
+  "business": 91,
+  "roads": "ARAAUA-F",
+  "seals": "BIQ",
+  "tally": 2
+ },
+ "MICA/171": {
+  "border": 4,
+  "business": 33,
+  "roads": "ARAWLALPL-A",
+  "seals": "AP",
+  "tally": 2
+ },
+ "MICA/203": {
+  "border": 2,
+  "business": 21,
+  "roads": "RPCR-C",
+  "seals": "KUX",
+  "tally": 3
+ },
+ "MICA/240": {
+  "border": 1,
+  "business": 22,
+  "roads": "ALC-D",
+  "seals": "O",
+  "tally": 1
+ },
+ "MICA/288": {
+  "border": 3,
+  "business": 11,
+  "roads": "DPCWAA-E",
+  "seals": "AOP",
+  "tally": 3
+ },
+ "MICA/307": {
+  "border": 8,
+  "business": 23,
+  "roads": "CAPLWL-A",
+  "seals": "DV",
+  "tally": 1
+ },
+ "MICA/328": {
+  "border": 8,
+  "business": 42,
+  "roads": "DRWRAPU-B",
+  "seals": "NOP",
+  "tally": 2
+ },
+ "MICA/338": {
+  "border": 2,
+  "business": 31,
+  "roads": "ACUCUCPA-F",
+  "seals": "A??",
+  "tally": 5
+ },
+ "MICA/379": {
+  "border": 1,
+  "business": 32,
+  "roads": "AWCCLCR-E",
+  "seals": "RU",
+  "tally": 6
+ },
+ "MICA/446": {
+  "border": 3,
+  "business": 12,
+  "roads": "CALDRPAR-C",
+  "seals": "JO?",
+  "tally": 6
+ },
+ "MICA/526": {
+  "border": 3,
+  "business": 22,
+  "roads": "DCAWCAPDCCPAUCLC-D",
+  "seals": "HNP",
+  "tally": 3
+ },
+ "MICA/537": {
+  "border": 4,
+  "business": 91,
+  "roads": "A-A",
+  "seals": "?",
+  "tally": 8
+ },
+ "MICA/553": {
+  "border": 3,
+  "business": 21,
+  "roads": "LCWRCALUPPDL-F",
+  "seals": "QT?",
+  "tally": 0
+ },
+ "MICA/622": {
+  "border": 1,
+  "business": 41,
+  "roads": "RCWLAD-D",
+  "seals": "NT",
+  "tally": 4
+ },
+ "MICA/642": {
+  "border": 4,
+  "business": 23,
+  "roads": "LRCCCR-B",
+  "seals": "L",
+  "tally": 4
+ },
+ "MICA/680": {
+  "border": 2,
+  "business": 42,
+  "roads": "CUD-C",
+  "seals": "???",
+  "tally": 4
+ },
+ "MICA/773": {
+  "border": 8,
+  "business": 31,
+  "roads": "LLARCLLWAWCPU-E",
+  "seals": "J?",
+  "tally": 8
+ },
+ "MICA/785": {
+  "border": 1,
+  "business": 33,
+  "roads": "RD-F",
+  "seals": "R??",
+  "tally": 1
+ },
+ "MICA/823": {
+  "border": 4,
+  "business": 11,
+  "roads": "CCWDARARULALDWA-E",
+  "seals": "H?",
+  "tally": 6
+ },
+ "MICA/824": {
+  "border": 8,
+  "business": 12,
+  "roads": "DAPDLCWACPLUUULRL-B",
+  "seals": "DIS",
+  "tally": 3
+ },
+ "MICA/865": {
+  "border": 4,
+  "business": 22,
+  "roads": "RUPA-D",
+  "seals": "?",
+  "tally": 3
+ },
+ "MICA/948": {
+  "border": 3,
+  "business": 32,
+  "roads": "LADAALU-A",
+  "seals": "S??",
+  "tally": 5
+ },
+ "MICA/984": {
+  "border": 3,
+  "business": 31,
+  "roads": "ULDAACCCRRCW-C",
+  "seals": "J?",
+  "tally": 4
+ },
+ "NORTH/149": {
+  "border": 4,
+  "business": 32,
+  "roads": "PAWCCAPARDACLCUPCU-D",
+  "seals": "EX",
+  "tally": 5
+ },
+ "NORTH/255": {
+  "border": 3,
+  "business": 31,
+  "roads": "AACAUWAPLC-A",
+  "seals": "Q??",
+  "tally": 3
+ },
+ "NORTH/291": {
+  "border": 1,
+  "business": 22,
+  "roads": "UCADUDPUWDDC-B",
+  "seals": "AK",
+  "tally": 5
+ },
+ "NORTH/299": {
+  "border": 2,
+  "business": 23,
+  "roads": "ACLPRC-E",
+  "seals": "?",
+  "tally": 3
+ },
+ "NORTH/312": {
+  "border": 3,
+  "business": 11,
+  "roads": "RDA-C",
+  "seals": "QT",
+  "tally": 5
+ },
+ "NORTH/325": {
+  "border": 3,
+  "business": 42,
+  "roads": "A-F",
+  "seals": "?",
+  "tally": 6
+ },
+ "NORTH/562": {
+  "border": 8,
+  "business": 91,
+  "roads": "CA-A",
+  "seals": "AIM",
+  "tally": 5
+ },
+ "NORTH/583": {
+  "border": 8,
+  "business": 41,
+  "roads": "CWACPAUWC-C",
+  "seals": "MO",
+  "tally": 7
+ },
+ "NORTH/588": {
+  "border": 4,
+  "business": 33,
+  "roads": "CPAD-B",
+  "seals": "FO",
+  "tally": 3
+ },
+ "NORTH/597": {
+  "border": 1,
+  "business": 12,
+  "roads": "CL-D",
+  "seals": "V",
+  "tally": 10
+ },
+ "NORTH/623": {
+  "border": 8,
+  "business": 21,
+  "roads": "DACCACADLALUCRPA-F",
+  "seals": "F",
+  "tally": 1
+ },
+ "NORTH/637": {
+  "border": 2,
+  "business": 11,
+  "roads": "UDLCWLPU-E",
+  "seals": "TX",
+  "tally": 5
+ },
+ "NORTH/652": {
+  "border": 8,
+  "business": 22,
+  "roads": "RPWDAWAUCCULRPU-C",
+  "seals": "EO",
+  "tally": 2
+ },
+ "NORTH/718": {
+  "border": 4,
+  "business": 32,
+  "roads": "ALDPDWWCDWWADC-A",
+  "seals": "HP?",
+  "tally": 7
+ },
+ "NORTH/749": {
+  "border": 3,
+  "business": 31,
+  "roads": "LPA-D",
+  "seals": "MV?",
+  "tally": 5
+ },
+ "NORTH/771": {
+  "border": 3,
+  "business": 42,
+  "roads": "-F",
+  "seals": "GNP",
+  "tally": 4
+ },
+ "NORTH/836": {
+  "border": 1,
+  "business": 41,
+  "roads": "UDUCWDAULAD-B",
+  "seals": "UV",
+  "tally": 4
+ },
+ "NORTH/841": {
+  "border": 3,
+  "business": 91,
+  "roads": "AUWUA-E",
+  "seals": "T?",
+  "tally": 4
+ },
+ "NORTH/842": {
+  "border": 3,
+  "business": 23,
+  "roads": "RCWCCWCLPC-B",
+  "seals": "OS",
+  "tally": 7
+ },
+ "NORTH/853": {
+  "border": 2,
+  "business": 12,
+  "roads": "LPC-C",
+  "seals": "KR",
+  "tally": 2
+ },
+ "NORTH/886": {
+  "border": 2,
+  "business": 21,
+  "roads": "CWDDRRCD-E",
+  "seals": "P?",
+  "tally": 5
+ },
+ "NORTH/893": {
+  "border": 1,
+  "business": 33,
+  "roads": "AUUUU-D",
+  "seals": "HX",
+  "tally": 4
+ },
+ "NORTH/914": {
+  "border": 4,
+  "business": 11,
+  "roads": "AWDCLWCCCCWAAUCPAD-A",
+  "seals": "R",
+  "tally": 5
+ },
+ "NORTH/930": {
+  "border": 4,
+  "business": 22,
+  "roads": "DAUCAPCCALAWAL-F",
+  "seals": "FU",
+  "tally": 2
+ },
+ "OLIVE/102": {
+  "border": 1,
+  "business": 21,
+  "roads": "CLPDRLRDA-F",
+  "seals": "RV",
+  "tally": 6
+ },
+ "OLIVE/224": {
+  "border": 8,
+  "business": 42,
+  "roads": "APRACA-B",
+  "seals": "FO",
+  "tally": 3
+ },
+ "OLIVE/241": {
+  "border": 2,
+  "business": 23,
+  "roads": "PUARAAUL-A",
+  "seals": "KO",
+  "tally": 4
+ },
+ "OLIVE/243": {
+  "border": 3,
+  "business": 22,
+  "roads": "CLLCA-E",
+  "seals": "?",
+  "tally": 8
+ },
+ "OLIVE/262": {
+  "border": 3,
+  "business": 41,
+  "roads": "CC-D",
+  "seals": "NW",
+  "tally": 1
+ },
+ "OLIVE/263": {
+  "border": 1,
+  "business": 31,
+  "roads": "ARWULAWRWD-C",
+  "seals": "FS",
+  "tally": 4
+ },
+ "OLIVE/298": {
+  "border": 4,
+  "business": 32,
+  "roads": "CDA-B",
+  "seals": "BS",
+  "tally": 2
+ },
+ "OLIVE/303": {
+  "border": 4,
+  "business": 33,
+  "roads": "ARRAPLWRUWUCPUR-E",
+  "seals": "AQ",
+  "tally": 2
+ },
+ "OLIVE/310": {
+  "border": 8,
+  "business": 91,
+  "roads": "CURPDCWDCWU-A",
+  "seals": "LV",
+  "tally": 2
+ },
+ "OLIVE/390": {
+  "border": 3,
+  "business": 12,
+  "roads": "AD-D",
+  "seals": "C?",
+  "tally": 2
+ },
+ "OLIVE/401": {
+  "border": 3,
+  "business": 11,
+  "roads": "URDAWAU-C",
+  "seals": "?",
+  "tally": 3
+ },
+ "OLIVE/501": {
+  "border": 1,
+  "business": 23,
+  "roads": "DCACPDWAUPCDWLCC-F",
+  "seals": "N?",
+  "tally": 3
+ },
+ "OLIVE/558": {
+  "border": 4,
+  "business": 22,
+  "roads": "L-A",
+  "seals": "HT?",
+  "tally": 6
+ },
+ "OLIVE/596": {
+  "border": 2,
+  "business": 41,
+  "roads": "ALCLDLRPLRLRRRLPC-B",
+  "seals": "CS",
+  "tally": 3
+ },
+ "OLIVE/607": {
+  "border": 3,
+  "business": 21,
+  "roads": "CRULRWULC-C",
+  "seals": "J?",
+  "tally": 4
+ },
+ "OLIVE/621": {
+  "border": 8,
+  "business": 32,
+  "roads": "CWCCLDCLCWR-D",
+  "seals": "MP?",
+  "tally": 5
+ },
+ "OLIVE/671": {
+  "border": 2,
+  "business": 31,
+  "roads": "RCPLPRAPLR-F",
+  "seals": "IQ",
+  "tally": 1
+ },
+ "OLIVE/673": {
+  "border": 3,
+  "business": 33,
+  "roads": "LWARRAL-E",
+  "seals": "CG",
+  "tally": 2
+ },
+ "OLIVE/697": {
+  "border": 4,
+  "business": 42,
+  "roads": "DCWPDWCUWDD-C",
+  "seals": "Q",
+  "tally": 4
+ },
+ "OLIVE/711": {
+  "border": 1,
+  "business": 91,
+  "roads": "C-F",
+  "seals": "FG",
+  "tally": 3
+ },
+ "OLIVE/870": {
+  "border": 8,
+  "business": 11,
+  "roads": "ARAUCADDCUC-E",
+  "seals": "??",
+  "tally": 3
+ },
+ "OLIVE/883": {
+  "border": 1,
+  "business": 12,
+  "roads": "RRAPAAA-B",
+  "seals": "Q?",
+  "tally": 2
+ },
+ "OLIVE/893": {
+  "border": 3,
+  "business": 31,
+  "roads": "LPULDAUCUU-D",
+  "seals": "BV?",
+  "tally": 3
+ },
+ "OLIVE/916": {
+  "border": 3,
+  "business": 23,
+  "roads": "DARU-A",
+  "seals": "ES",
+  "tally": 5
+ },
+ "PEARL/263": {
+  "border": 2,
+  "business": 91,
+  "roads": "AWL-C",
+  "seals": "T?",
+  "tally": 2
+ },
+ "PEARL/279": {
+  "border": 4,
+  "business": 33,
+  "roads": "UPAPAPAPAAAA-B",
+  "seals": "??",
+  "tally": 2
+ },
+ "PEARL/367": {
+  "border": 3,
+  "business": 31,
+  "roads": "AA-E",
+  "seals": "B?",
+  "tally": 8
+ },
+ "PEARL/413": {
+  "border": 8,
+  "business": 32,
+  "roads": "AL-F",
+  "seals": "NO",
+  "tally": 1
+ },
+ "PEARL/432": {
+  "border": 3,
+  "business": 23,
+  "roads": "LLCLRPALRCWPLADR-D",
+  "seals": "AX",
+  "tally": 4
+ },
+ "PEARL/442": {
+  "border": 8,
+  "business": 22,
+  "roads": "CCCRACLCAA-A",
+  "seals": "BC",
+  "tally": 4
+ },
+ "PEARL/447": {
+  "border": 1,
+  "business": 21,
+  "roads": "CA-B",
+  "seals": "FL",
+  "tally": 4
+ },
+ "PEARL/448": {
+  "border": 4,
+  "business": 42,
+  "roads": "CWCPR-D",
+  "seals": "U??",
+  "tally": 5
+ },
+ "PEARL/450": {
+  "border": 4,
+  "business": 11,
+  "roads": "UCWCLDRWRU-C",
+  "seals": "E",
+  "tally": 4
+ },
+ "PEARL/465": {
+  "border": 2,
+  "business": 41,
+  "roads": "AWRR-E",
+  "seals": "C?",
+  "tally": 6
+ },
+ "PEARL/556": {
+  "border": 3,
+  "business": 12,
+  "roads": "LD-A",
+  "seals": "JT",
+  "tally": 4
+ },
+ "PEARL/573": {
+  "border": 3,
+  "business": 91,
+  "roads": "UAWUWLDWCCDDARAURWA-F",
+  "seals": "CX",
+  "tally": 2
+ },
+ "PEARL/582": {
+  "border": 1,
+  "business": 32,
+  "roads": "RC-B",
+  "seals": "CVX",
+  "tally": 5
+ },
+ "PEARL/589": {
+  "border": 8,
+  "business": 21,
+  "roads": "RWLWARWCPR-A",
+  "seals": "RW",
+  "tally": 3
+ },
+ "PEARL/595": {
+  "border": 3,
+  "business": 22,
+  "roads": "ALARAWRARD-E",
+  "seals": "EW",
+  "tally": 4
+ },
+ "PEARL/621": {
+  "border": 2,
+  "business": 33,
+  "roads": "RLAPAA-D",
+  "seals": "S",
+  "tally": 2
+ },
+ "PEARL/648": {
+  "border": 3,
+  "business": 42,
+  "roads": "UCRACWWAAPAR-C",
+  "seals": "FSU",
+  "tally": 6
+ },
+ "PEARL/689": {
+  "border": 1,
+  "business": 23,
+  "roads": "RWC-F",
+  "seals": "GP",
+  "tally": 4
+ },
+ "PEARL/734": {
+  "border": 8,
+  "business": 11,
+  "roads": "CWDRDPAWUU-A",
+  "seals": "GU",
+  "tally": 5
+ },
+ "PEARL/740": {
+  "border": 4,
+  "business": 31,
+  "roads": "ADDPCADU-D",
+  "seals": "C?",
+  "tally": 7
+ },
+ "PEARL/762": {
+  "border": 4,
+  "business": 12,
+  "roads": "AUPCLWAWAPAUCWADL-E",
+  "seals": "T?",
+  "tally": 5
+ },
+ "PEARL/811": {
+  "border": 3,
+  "business": 91,
+  "roads": "LAUWCWDWUDUWD-B",
+  "seals": "BFV",
+  "tally": 5
+ },
+ "PEARL/831": {
+  "border": 1,
+  "business": 41,
+  "roads": "LPA-F",
+  "seals": "X?",
+  "tally": 3
+ },
+ "PEARL/952": {
+  "border": 2,
+  "business": 22,
+  "roads": "DWUCUUDWDAUALPDUA-C",
+  "seals": "NO?",
+  "tally": 3
+ },
+ "QUARTZ/146": {
+  "border": 1,
+  "business": 22,
+  "roads": "CCPD-F",
+  "seals": "DT",
+  "tally": 5
+ },
+ "QUARTZ/193": {
+  "border": 2,
+  "business": 21,
+  "roads": "UCDPCLR-D",
+  "seals": "PUX",
+  "tally": 3
+ },
+ "QUARTZ/405": {
+  "border": 1,
+  "business": 23,
+  "roads": "RD-C",
+  "seals": "MS",
+  "tally": 4
+ },
+ "QUARTZ/413": {
+  "border": 3,
+  "business": 11,
+  "roads": "LRWCWRCLUPUCDPCPCWCLC-A",
+  "seals": "I?",
+  "tally": 5
+ },
+ "QUARTZ/425": {
+  "border": 3,
+  "business": 33,
+  "roads": "LACWAAAP-E",
+  "seals": "JR",
+  "tally": 3
+ },
+ "QUARTZ/426": {
+  "border": 8,
+  "business": 32,
+  "roads": "UAWRUPCDPC-B",
+  "seals": "BF?",
+  "tally": 4
+ },
+ "QUARTZ/428": {
+  "border": 2,
+  "business": 31,
+  "roads": "ADCCACUA-B",
+  "seals": "??",
+  "tally": 7
+ },
+ "QUARTZ/522": {
+  "border": 2,
+  "business": 11,
+  "roads": "ACCPCAPAACC-A",
+  "seals": "BDL",
+  "tally": 10
+ },
+ "QUARTZ/526": {
+  "border": 4,
+  "business": 42,
+  "roads": "UDC-C",
+  "seals": "JO",
+  "tally": 3
+ },
+ "QUARTZ/582": {
+  "border": 3,
+  "business": 32,
+  "roads": "DAPULCP-D",
+  "seals": "AB?",
+  "tally": 7
+ },
+ "QUARTZ/600": {
+  "border": 4,
+  "business": 41,
+  "roads": "RC-E",
+  "seals": "IR",
+  "tally": 7
+ },
+ "QUARTZ/701": {
+  "border": 3,
+  "business": 23,
+  "roads": "AWAWRAPCPRACWRR-F",
+  "seals": "Q?",
+  "tally": 4
+ },
+ "QUARTZ/702": {
+  "border": 2,
+  "business": 12,
+  "roads": "CWLWCWRCD-B",
+  "seals": "PUV",
+  "tally": 1
+ },
+ "QUARTZ/708": {
+  "border": 2,
+  "business": 11,
+  "roads": "CWRCWDAPCWD-F",
+  "seals": "X?",
+  "tally": 4
+ },
+ "QUARTZ/716": {
+  "border": 3,
+  "business": 91,
+  "roads": "ACDCAPLWUCLWRWLD-A",
+  "seals": "GS",
+  "tally": 2
+ },
+ "QUARTZ/729": {
+  "border": 1,
+  "business": 31,
+  "roads": "CD-E",
+  "seals": "EV",
+  "tally": 5
+ },
+ "QUARTZ/737": {
+  "border": 3,
+  "business": 21,
+  "roads": "UUDCUWU-D",
+  "seals": "BEW",
+  "tally": 4
+ },
+ "QUARTZ/752": {
+  "border": 3,
+  "business": 22,
+  "roads": "UWUL-C",
+  "seals": "OX",
+  "tally": 4
+ },
+ "QUARTZ/809": {
+  "border": 1,
+  "business": 33,
+  "roads": "RDRCRUCPLWC-D",
+  "seals": "ER",
+  "tally": 5
+ },
+ "QUARTZ/821": {
+  "border": 1,
+  "business": 12,
+  "roads": "DARCCCD-A",
+  "seals": "Q?",
+  "tally": 1
+ },
+ "QUARTZ/830": {
+  "border": 8,
+  "business": 31,
+  "roads": "U-E",
+  "seals": "IR",
+  "tally": 5
+ },
+ "QUARTZ/857": {
+  "border": 2,
+  "business": 33,
+  "roads": "RACR-C",
+  "seals": "PV",
+  "tally": 4
+ },
+ "QUARTZ/896": {
+  "border": 4,
+  "business": 91,
+  "roads": "CWCCCRACCRPC-F",
+  "seals": "JW",
+  "tally": 2
+ },
+ "QUARTZ/953": {
+  "border": 8,
+  "business": 42,
+  "roads": "UAPPAWCWL-B",
+  "seals": "S",
+  "tally": 1
+ },
+ "ROWAN/115": {
+  "border": 3,
+  "business": 11,
+  "roads": "AURCDRLARPU-E",
+  "seals": "LPW",
+  "tally": 3
+ },
+ "ROWAN/148": {
+  "border": 2,
+  "business": 12,
+  "roads": "DACWDRDWURWUU-A",
+  "seals": "R?",
+  "tally": 7
+ },
+ "ROWAN/199": {
+  "border": 2,
+  "business": 12,
+  "roads": "ACPCCCWCCA-C",
+  "seals": "FHR",
+  "tally": 3
+ },
+ "ROWAN/211": {
+  "border": 3,
+  "business": 33,
+  "roads": "RUUA-D",
+  "seals": "U?",
+  "tally": 6
+ },
+ "ROWAN/247": {
+  "border": 4,
+  "business": 23,
+  "roads": "DALRCDDDRUCWCCA-B",
+  "seals": "Q?",
+  "tally": 5
+ },
+ "ROWAN/269": {
+  "border": 4,
+  "business": 22,
+  "roads": "AC-F",
+  "seals": "AB",
+  "tally": 6
+ },
+ "ROWAN/293": {
+  "border": 8,
+  "business": 22,
+  "roads": "PUCDRWA-F",
+  "seals": "AI",
+  "tally": 4
+ },
+ "ROWAN/381": {
+  "border": 8,
+  "business": 21,
+  "roads": "RWCUWUC-D",
+  "seals": "BS",
+  "tally": 5
+ },
+ "ROWAN/389": {
+  "border": 1,
+  "business": 31,
+  "roads": "ALWDCAC-C",
+  "seals": "LR",
+  "tally": 3
+ },
+ "ROWAN/428": {
+  "border": 4,
+  "business": 32,
+  "roads": "ACDRWCUA-B",
+  "seals": "V?",
+  "tally": 3
+ },
+ "ROWAN/494": {
+  "border": 3,
+  "business": 33,
+  "roads": "CACRPDWCAA-A",
+  "seals": "HK",
+  "tally": 5
+ },
+ "ROWAN/510": {
+  "border": 1,
+  "business": 31,
+  "roads": "UCDRWLAAPR-E",
+  "seals": "DM",
+  "tally": 2
+ },
+ "ROWAN/544": {
+  "border": 3,
+  "business": 41,
+  "roads": "AWRAUA-B",
+  "seals": "V",
+  "tally": 7
+ },
+ "ROWAN/628": {
+  "border": 3,
+  "business": 42,
+  "roads": "DRLAWC-F",
+  "seals": "MV",
+  "tally": 4
+ },
+ "ROWAN/688": {
+  "border": 8,
+  "business": 11,
+  "roads": "ALADAPDDA-C",
+  "seals": "X",
+  "tally": 4
+ },
+ "ROWAN/716": {
+  "border": 8,
+  "business": 42,
+  "roads": "AALCR-E",
+  "seals": "B",
+  "tally": 7
+ },
+ "ROWAN/900": {
+  "border": 2,
+  "business": 91,
+  "roads": "RAWAPUUPRAPAU-D",
+  "seals": "?",
+  "tally": 8
+ },
+ "ROWAN/901": {
+  "border": 2,
+  "business": 32,
+  "roads": "APA-A",
+  "seals": "AH",
+  "tally": 4
+ },
+ "ROWAN/904": {
+  "border": 1,
+  "business": 31,
+  "roads": "RWUUDCD-D",
+  "seals": "F?",
+  "tally": 2
+ },
+ "ROWAN/905": {
+  "border": 8,
+  "business": 12,
+  "roads": "AWLWCCLWCDAPLAPU-B",
+  "seals": "D?",
+  "tally": 4
+ },
+ "ROWAN/929": {
+  "border": 1,
+  "business": 23,
+  "roads": "AUU-E",
+  "seals": "JKR",
+  "tally": 2
+ },
+ "ROWAN/941": {
+  "border": 8,
+  "business": 11,
+  "roads": "DCCA-C",
+  "seals": "AC",
+  "tally": 2
+ },
+ "ROWAN/952": {
+  "border": 3,
+  "business": 21,
+  "roads": "CWCUPCADADLRA-A",
+  "seals": "GX",
+  "tally": 4
+ },
+ "ROWAN/978": {
+  "border": 4,
+  "business": 22,
+  "roads": "ACWAW-F",
+  "seals": "N",
+  "tally": 4
+ },
+ "SWIFT/125": {
+  "border": 4,
+  "business": 41,
+  "roads": "PACCPAWR-A",
+  "seals": "X",
+  "tally": 9
+ },
+ "SWIFT/137": {
+  "border": 3,
+  "business": 32,
+  "roads": "AWCAA-D",
+  "seals": "EV",
+  "tally": 8
+ },
+ "SWIFT/179": {
+  "border": 2,
+  "business": 42,
+  "roads": "CWRACWWLAC-C",
+  "seals": "FH?",
+  "tally": 8
+ },
+ "SWIFT/198": {
+  "border": 3,
+  "business": 33,
+  "roads": "CC-E",
+  "seals": "DH",
+  "tally": 2
+ },
+ "SWIFT/223": {
+  "border": 8,
+  "business": 11,
+  "roads": "CWCRWA-B",
+  "seals": "GS",
+  "tally": 2
+ },
+ "SWIFT/269": {
+  "border": 8,
+  "business": 91,
+  "roads": "CC-F",
+  "seals": "KR",
+  "tally": 3
+ },
+ "SWIFT/282": {
+  "border": 3,
+  "business": 12,
+  "roads": "CWR-B",
+  "seals": "D?",
+  "tally": 4
+ },
+ "SWIFT/295": {
+  "border": 1,
+  "business": 11,
+  "roads": "CUDWUC-D",
+  "seals": "O?",
+  "tally": 10
+ },
+ "SWIFT/301": {
+  "border": 2,
+  "business": 23,
+  "roads": "CCALR-A",
+  "seals": "?",
+  "tally": 5
+ },
+ "SWIFT/324": {
+  "border": 2,
+  "business": 23,
+  "roads": "CCLRLAWAPDC-C",
+  "seals": "HN",
+  "tally": 5
+ },
+ "SWIFT/326": {
+  "border": 1,
+  "business": 22,
+  "roads": "CRPARC-F",
+  "seals": "U?",
+  "tally": 5
+ },
+ "SWIFT/370": {
+  "border": 1,
+  "business": 11,
+  "roads": "RDRUAC-E",
+  "seals": "TV",
+  "tally": 5
+ },
+ "SWIFT/421": {
+  "border": 4,
+  "business": 31,
+  "roads": "RLRARRDRRA-F",
+  "seals": "?",
+  "tally": 4
+ },
+ "SWIFT/427": {
+  "border": 3,
+  "business": 33,
+  "roads": "LACUPA-C",
+  "seals": "OQ",
+  "tally": 5
+ },
+ "SWIFT/490": {
+  "border": 2,
+  "business": 32,
+  "roads": "ALC-B",
+  "seals": "CS",
+  "tally": 1
+ },
+ "SWIFT/493": {
+  "border": 4,
+  "business": 21,
+  "roads": "ADWCURPADPCDPL-E",
+  "seals": "BM",
+  "tally": 3
+ },
+ "SWIFT/595": {
+  "border": 3,
+  "business": 12,
+  "roads": "AURCLUA-D",
+  "seals": "FM",
+  "tally": 2
+ },
+ "SWIFT/629": {
+  "border": 8,
+  "business": 41,
+  "roads": "DWCRPCAU-A",
+  "seals": "FX",
+  "tally": 5
+ },
+ "SWIFT/799": {
+  "border": 8,
+  "business": 42,
+  "roads": "UAUDWUACCDACAWDR-A",
+  "seals": "OX?",
+  "tally": 6
+ },
+ "SWIFT/840": {
+  "border": 3,
+  "business": 91,
+  "roads": "CDWCWCCAWD-F",
+  "seals": "?",
+  "tally": 2
+ },
+ "SWIFT/891": {
+  "border": 1,
+  "business": 22,
+  "roads": "UCCD-C",
+  "seals": "MX",
+  "tally": 2
+ },
+ "SWIFT/917": {
+  "border": 3,
+  "business": 21,
+  "roads": "A-D",
+  "seals": "J?",
+  "tally": 6
+ },
+ "SWIFT/975": {
+  "border": 1,
+  "business": 31,
+  "roads": "RUPDDA-E",
+  "seals": "CL",
+  "tally": 2
+ },
+ "SWIFT/988": {
+  "border": 3,
+  "business": 23,
+  "roads": "RUWLAUCWCWU-B",
+  "seals": "P?",
+  "tally": 5
+ },
+ "TAMAR/103": {
+  "border": 1,
+  "business": 91,
+  "roads": "CLC-C",
+  "seals": "E",
+  "tally": 1
+ },
+ "TAMAR/121": {
+  "border": 1,
+  "business": 31,
+  "roads": "DAW-D",
+  "seals": "AQX",
+  "tally": 3
+ },
+ "TAMAR/124": {
+  "border": 2,
+  "business": 11,
+  "roads": "WUWCDWLWAWDARURUA-E",
+  "seals": "SV",
+  "tally": 6
+ },
+ "TAMAR/173": {
+  "border": 2,
+  "business": 32,
+  "roads": "AULLWAWLRALWRAL-B",
+  "seals": "M?",
+  "tally": 5
+ },
+ "TAMAR/174": {
+  "border": 4,
+  "business": 33,
+  "roads": "AADARC-A",
+  "seals": "MX?",
+  "tally": 4
+ },
+ "TAMAR/264": {
+  "border": 8,
+  "business": 12,
+  "roads": "AAWAC-F",
+  "seals": "CV",
+  "tally": 6
+ },
+ "TAMAR/309": {
+  "border": 4,
+  "business": 11,
+  "roads": "A-B",
+  "seals": "OV",
+  "tally": 7
+ },
+ "TAMAR/526": {
+  "border": 8,
+  "business": 21,
+  "roads": "AWRURWAWAACUDLWUU-E",
+  "seals": "AC",
+  "tally": 1
+ },
+ "TAMAR/529": {
+  "border": 3,
+  "business": 42,
+  "roads": "LCULAWLWW-A",
+  "seals": "O?",
+  "tally": 4
+ },
+ "TAMAR/539": {
+  "border": 3,
+  "business": 41,
+  "roads": "UCWDA-F",
+  "seals": "I?",
+  "tally": 7
+ },
+ "TAMAR/541": {
+  "border": 2,
+  "business": 21,
+  "roads": "AWLAWUWUADAP-C",
+  "seals": "S?",
+  "tally": 5
+ },
+ "TAMAR/621": {
+  "border": 2,
+  "business": 22,
+  "roads": "DDADDWCDACL-D",
+  "seals": "?",
+  "tally": 4
+ },
+ "TAMAR/686": {
+  "border": 1,
+  "business": 23,
+  "roads": "CUPLUD-A",
+  "seals": "X?",
+  "tally": 7
+ },
+ "TAMAR/692": {
+  "border": 8,
+  "business": 22,
+  "roads": "LUAADWDLWCAWCPA-D",
+  "seals": "F?",
+  "tally": 5
+ },
+ "TAMAR/696": {
+  "border": 8,
+  "business": 32,
+  "roads": "A-B",
+  "seals": "M?",
+  "tally": 4
+ },
+ "TAMAR/701": {
+  "border": 1,
+  "business": 23,
+  "roads": "CCPCALC-E",
+  "seals": "A",
+  "tally": 6
+ },
+ "TAMAR/799": {
+  "border": 3,
+  "business": 31,
+  "roads": "A-C",
+  "seals": "GI",
+  "tally": 4
+ },
+ "TAMAR/816": {
+  "border": 8,
+  "business": 31,
+  "roads": "DCWRWCUWR-F",
+  "seals": "S",
+  "tally": 1
+ },
+ "TAMAR/836": {
+  "border": 8,
+  "business": 32,
+  "roads": "AWRAPA-B",
+  "seals": "??",
+  "tally": 5
+ },
+ "TAMAR/843": {
+  "border": 3,
+  "business": 33,
+  "roads": "DWCACCWDCUR-C",
+  "seals": "LX",
+  "tally": 2
+ },
+ "TAMAR/857": {
+  "border": 4,
+  "business": 11,
+  "roads": "CWAPCLLPAAA-E",
+  "seals": "BPR",
+  "tally": 3
+ },
+ "TAMAR/923": {
+  "border": 2,
+  "business": 12,
+  "roads": "DCLWCCUAPRACAPCPAU-D",
+  "seals": "C",
+  "tally": 3
+ },
+ "TAMAR/942": {
+  "border": 4,
+  "business": 91,
+  "roads": "CLRLLAC-A",
+  "seals": "U?",
+  "tally": 3
+ },
+ "TAMAR/949": {
+  "border": 3,
+  "business": 41,
+  "roads": "CDWCAU-F",
+  "seals": "FK",
+  "tally": 4
+ },
+ "UNION/116": {
+  "border": 3,
+  "business": 12,
+  "roads": "UCWDRAWAPA-E",
+  "seals": "H",
+  "tally": 6
+ },
+ "UNION/204": {
+  "border": 3,
+  "business": 11,
+  "roads": "DPCPULA-C",
+  "seals": "CO",
+  "tally": 6
+ },
+ "UNION/228": {
+  "border": 2,
+  "business": 31,
+  "roads": "UCAACU-F",
+  "seals": "EM?",
+  "tally": 1
+ },
+ "UNION/232": {
+  "border": 2,
+  "business": 91,
+  "roads": "RCCC-B",
+  "seals": "JQ",
+  "tally": 4
+ },
+ "UNION/238": {
+  "border": 1,
+  "business": 21,
+  "roads": "AWLWLAARA-D",
+  "seals": "Q?",
+  "tally": 2
+ },
+ "UNION/239": {
+  "border": 8,
+  "business": 23,
+  "roads": "DCLAWLAAD-A",
+  "seals": "E??",
+  "tally": 5
+ },
+ "UNION/281": {
+  "border": 1,
+  "business": 22,
+  "roads": "RPLAADPRWAUAPL-B",
+  "seals": "???",
+  "tally": 6
+ },
+ "UNION/323": {
+  "border": 8,
+  "business": 41,
+  "roads": "CWLAAWCAD-D",
+  "seals": "IOW",
+  "tally": 5
+ },
+ "UNION/326": {
+  "border": 3,
+  "business": 33,
+  "roads": "DUDWCPCRU-E",
+  "seals": "EO",
+  "tally": 4
+ },
+ "UNION/357": {
+  "border": 3,
+  "business": 32,
+  "roads": "UAALLA-C",
+  "seals": "BPU",
+  "tally": 4
+ },
+ "UNION/364": {
+  "border": 2,
+  "business": 33,
+  "roads": "C-F",
+  "seals": "JV",
+  "tally": 6
+ },
+ "UNION/406": {
+  "border": 4,
+  "business": 11,
+  "roads": "PCACPPAUADAA-A",
+  "seals": "M",
+  "tally": 4
+ },
+ "UNION/473": {
+  "border": 1,
+  "business": 42,
+  "roads": "LCALCAWCLC-E",
+  "seals": "EQ",
+  "tally": 6
+ },
+ "UNION/498": {
+  "border": 1,
+  "business": 41,
+  "roads": "DWAUACWCWAPCRCWAC-A",
+  "seals": "A",
+  "tally": 2
+ },
+ "UNION/509": {
+  "border": 1,
+  "business": 32,
+  "roads": "AWAACCPL-F",
+  "seals": "S",
+  "tally": 4
+ },
+ "UNION/575": {
+  "border": 3,
+  "business": 42,
+  "roads": "ALWURDU-D",
+  "seals": "B?",
+  "tally": 5
+ },
+ "UNION/629": {
+  "border": 4,
+  "business": 22,
+  "roads": "ADAUPRPA-B",
+  "seals": "OX",
+  "tally": 7
+ },
+ "UNION/732": {
+  "border": 2,
+  "business": 11,
+  "roads": "D-C",
+  "seals": "BQS",
+  "tally": 5
+ },
+ "UNION/757": {
+  "border": 4,
+  "business": 23,
+  "roads": "AUWDACWWCRDUA-A",
+  "seals": "BI?",
+  "tally": 5
+ },
+ "UNION/769": {
+  "border": 2,
+  "business": 21,
+  "roads": "DURWC-C",
+  "seals": "GI",
+  "tally": 3
+ },
+ "UNION/780": {
+  "border": 8,
+  "business": 31,
+  "roads": "UWRLUWACR-B",
+  "seals": "KX",
+  "tally": 4
+ },
+ "UNION/823": {
+  "border": 8,
+  "business": 12,
+  "roads": "DLWDUAUUWDRUWCDCPR-D",
+  "seals": "FS",
+  "tally": 5
+ },
+ "UNION/927": {
+  "border": 3,
+  "business": 33,
+  "roads": "CDADDLACPC-E",
+  "seals": "?",
+  "tally": 5
+ },
+ "UNION/993": {
+  "border": 3,
+  "business": 91,
+  "roads": "LPUAA-F",
+  "seals": "FP",
+  "tally": 2
+ },
+ "VESTA/116": {
+  "border": 2,
+  "business": 22,
+  "roads": "ARDALDRUPRDU-F",
+  "seals": "C?",
+  "tally": 1
+ },
+ "VESTA/143": {
+  "border": 3,
+  "business": 23,
+  "roads": "ARLPUAULALCD-A",
+  "seals": "BDU",
+  "tally": 0
+ },
+ "VESTA/162": {
+  "border": 3,
+  "business": 21,
+  "roads": "APRADLUWDUWCLLCA-B",
+  "seals": "SW?",
+  "tally": 3
+ },
+ "VESTA/206": {
+  "border": 2,
+  "business": 11,
+  "roads": "LPLAP-D",
+  "seals": "L",
+  "tally": 5
+ },
+ "VESTA/217": {
+  "border": 1,
+  "business": 42,
+  "roads": "RDDLC-E",
+  "seals": "BT",
+  "tally": 5
+ },
+ "VESTA/243": {
+  "border": 1,
+  "business": 32,
+  "roads": "LAUAAALUPA-C",
+  "seals": "F??",
+  "tally": 4
+ },
+ "VESTA/297": {
+  "border": 1,
+  "business": 41,
+  "roads": "LPAAPCPU-A",
+  "seals": "IR",
+  "tally": 6
+ },
+ "VESTA/302": {
+  "border": 4,
+  "business": 31,
+  "roads": "C-B",
+  "seals": "GP",
+  "tally": 4
+ },
+ "VESTA/374": {
+  "border": 2,
+  "business": 33,
+  "roads": "CUWDCAUPPRD-C",
+  "seals": "W?",
+  "tally": 5
+ },
+ "VESTA/400": {
+  "border": 3,
+  "business": 11,
+  "roads": "CCACRARACPAWCLRW-D",
+  "seals": "G?",
+  "tally": 4
+ },
+ "VESTA/428": {
+  "border": 3,
+  "business": 12,
+  "roads": "LAURDR-E",
+  "seals": "???",
+  "tally": 6
+ },
+ "VESTA/432": {
+  "border": 2,
+  "business": 12,
+  "roads": "CWLD-F",
+  "seals": "??",
+  "tally": 5
+ },
+ "VESTA/526": {
+  "border": 8,
+  "business": 32,
+  "roads": "CDACWCAWDCPULC-E",
+  "seals": "R?",
+  "tally": 3
+ },
+ "VESTA/558": {
+  "border": 8,
+  "business": 31,
+  "roads": "UAC-D",
+  "seals": "M?",
+  "tally": 8
+ },
+ "VESTA/600": {
+  "border": 3,
+  "business": 91,
+  "roads": "DAUWR-A",
+  "seals": "FN?",
+  "tally": 5
+ },
+ "VESTA/701": {
+  "border": 3,
+  "business": 33,
+  "roads": "CAAA-C",
+  "seals": "EO",
+  "tally": 6
+ },
+ "VESTA/745": {
+  "border": 4,
+  "business": 41,
+  "roads": "CCDCAWCUAPC-F",
+  "seals": "?",
+  "tally": 5
+ },
+ "VESTA/821": {
+  "border": 4,
+  "business": 21,
+  "roads": "ACUAPD-B",
+  "seals": "T?",
+  "tally": 4
+ },
+ "VESTA/823": {
+  "border": 1,
+  "business": 42,
+  "roads": "AD-C",
+  "seals": "W",
+  "tally": 4
+ },
+ "VESTA/839": {
+  "border": 1,
+  "business": 23,
+  "roads": "ADPALUAADA-F",
+  "seals": "I??",
+  "tally": 7
+ },
+ "VESTA/852": {
+  "border": 8,
+  "business": 11,
+  "roads": "RRWRCALCRAAACWLRAU-E",
+  "seals": "EX?",
+  "tally": 6
+ },
+ "VESTA/867": {
+  "border": 8,
+  "business": 91,
+  "roads": "CLLACRPCAARAWAUA-D",
+  "seals": "M?",
+  "tally": 2
+ },
+ "VESTA/892": {
+  "border": 3,
+  "business": 22,
+  "roads": "LPU-A",
+  "seals": "T?",
+  "tally": 9
+ },
+ "VESTA/899": {
+  "border": 3,
+  "business": 12,
+  "roads": "DPCWLLCCLC-B",
+  "seals": "TX",
+  "tally": 5
+ },
+ "WREN/194": {
+  "border": 1,
+  "business": 31,
+  "roads": "WCARRUU-C",
+  "seals": "??",
+  "tally": 5
+ },
+ "WREN/216": {
+  "border": 8,
+  "business": 91,
+  "roads": "WCALLAWLRPAA-A",
+  "seals": "FW?",
+  "tally": 8
+ },
+ "WREN/334": {
+  "border": 1,
+  "business": 32,
+  "roads": "LALALWRLWDRUARA-B",
+  "seals": "??",
+  "tally": 2
+ },
+ "WREN/367": {
+  "border": 8,
+  "business": 33,
+  "roads": "RPLDLALL-E",
+  "seals": "LP",
+  "tally": 4
+ },
+ "WREN/411": {
+  "border": 2,
+  "business": 11,
+  "roads": "LDA-D",
+  "seals": "CM",
+  "tally": 5
+ },
+ "WREN/448": {
+  "border": 3,
+  "business": 23,
+  "roads": "ARAPA-F",
+  "seals": "EGU",
+  "tally": 7
+ },
+ "WREN/490": {
+  "border": 3,
+  "business": 22,
+  "roads": "DDUPA-C",
+  "seals": "IR",
+  "tally": 7
+ },
+ "WREN/507": {
+  "border": 2,
+  "business": 21,
+  "roads": "CPDLLUUDW-F",
+  "seals": "K?",
+  "tally": 2
+ },
+ "WREN/548": {
+  "border": 2,
+  "business": 12,
+  "roads": "DWRRCUUUPCLDCR-E",
+  "seals": "T?",
+  "tally": 5
+ },
+ "WREN/561": {
+  "border": 2,
+  "business": 11,
+  "roads": "UWC-A",
+  "seals": "NT?",
+  "tally": 1
+ },
+ "WREN/602": {
+  "border": 4,
+  "business": 12,
+  "roads": "ULDDRWULRPA-B",
+  "seals": "FHJ",
+  "tally": 4
+ },
+ "WREN/653": {
+  "border": 4,
+  "business": 31,
+  "roads": "APDLL-D",
+  "seals": "BW",
+  "tally": 4
+ },
+ "WREN/688": {
+  "border": 3,
+  "business": 42,
+  "roads": "RR-C",
+  "seals": "M?",
+  "tally": 4
+ },
+ "WREN/699": {
+  "border": 1,
+  "business": 33,
+  "roads": "RLWARWUPLA-B",
+  "seals": "H",
+  "tally": 4
+ },
+ "WREN/716": {
+  "border": 3,
+  "business": 41,
+  "roads": "CAPAPDWRARPAPAUADA-A",
+  "seals": "LN?",
+  "tally": 3
+ },
+ "WREN/741": {
+  "border": 1,
+  "business": 32,
+  "roads": "CCAALALRWAACWA-E",
+  "seals": "NS?",
+  "tally": 4
+ },
+ "WREN/818": {
+  "border": 8,
+  "business": 23,
+  "roads": "AACA-D",
+  "seals": "??",
+  "tally": 4
+ },
+ "WREN/824": {
+  "border": 3,
+  "business": 22,
+  "roads": "AAALCRAPAWLLPAPR-F",
+  "seals": "DOT",
+  "tally": 5
+ },
+ "WREN/848": {
+  "border": 8,
+  "business": 21,
+  "roads": "AWURWA-F",
+  "seals": "X?",
+  "tally": 1
+ },
+ "WREN/876": {
+  "border": 3,
+  "business": 32,
+  "roads": "DLPADWLWLRPARACD-A",
+  "seals": "IK?",
+  "tally": 4
+ },
+ "WREN/914": {
+  "border": 4,
+  "business": 91,
+  "roads": "APULACPRPCA-B",
+  "seals": "BK",
+  "tally": 2
+ },
+ "WREN/923": {
+  "border": 4,
+  "business": 11,
+  "roads": "UAPA-C",
+  "seals": "FP?",
+  "tally": 7
+ },
+ "WREN/948": {
+  "border": 1,
+  "business": 31,
+  "roads": "RP-E",
+  "seals": "L?",
+  "tally": 5
+ },
+ "WREN/972": {
+  "border": 1,
+  "business": 41,
+  "roads": "APALAPRLA-D",
+  "seals": "R?",
+  "tally": 3
+ },
+ "XENIA/115": {
+  "border": 8,
+  "business": 33,
+  "roads": "RDUCRD-A",
+  "seals": "KV",
+  "tally": 3
+ },
+ "XENIA/135": {
+  "border": 3,
+  "business": 32,
+  "roads": "AWAC-B",
+  "seals": "F",
+  "tally": 1
+ },
+ "XENIA/137": {
+  "border": 3,
+  "business": 31,
+  "roads": "CPDDRUUWRWAPC-C",
+  "seals": "X?",
+  "tally": 6
+ },
+ "XENIA/139": {
+  "border": 8,
+  "business": 12,
+  "roads": "UUWDUCCU-F",
+  "seals": "DG",
+  "tally": 1
+ },
+ "XENIA/212": {
+  "border": 2,
+  "business": 41,
+  "roads": "UDADPCDLR-D",
+  "seals": "KN",
+  "tally": 1
+ },
+ "XENIA/230": {
+  "border": 2,
+  "business": 42,
+  "roads": "ALAWCWLPRWLA-E",
+  "seals": "??",
+  "tally": 4
+ },
+ "XENIA/265": {
+  "border": 3,
+  "business": 22,
+  "roads": "UCPCUUPDPCD-A",
+  "seals": "V??",
+  "tally": 4
+ },
+ "XENIA/362": {
+  "border": 3,
+  "business": 23,
+  "roads": "DCC-E",
+  "seals": "KR?",
+  "tally": 4
+ },
+ "XENIA/413": {
+  "border": 1,
+  "business": 21,
+  "roads": "CPUDU-F",
+  "seals": "EK",
+  "tally": 4
+ },
+ "XENIA/469": {
+  "border": 4,
+  "business": 11,
+  "roads": "UPCDDC-C",
+  "seals": "?",
+  "tally": 7
+ },
+ "XENIA/509": {
+  "border": 1,
+  "business": 91,
+  "roads": "CRWRCRCCWDC-B",
+  "seals": "JR",
+  "tally": 9
+ },
+ "XENIA/531": {
+  "border": 4,
+  "business": 31,
+  "roads": "CUPRC-D",
+  "seals": "JW",
+  "tally": 8
+ },
+ "XENIA/532": {
+  "border": 3,
+  "business": 12,
+  "roads": "ARCUCPACWA-D",
+  "seals": "G?",
+  "tally": 2
+ },
+ "XENIA/561": {
+  "border": 2,
+  "business": 11,
+  "roads": "LPARCPAWDPDALPAPLUWA-A",
+  "seals": "QU?",
+  "tally": 5
+ },
+ "XENIA/594": {
+  "border": 2,
+  "business": 33,
+  "roads": "RRAACRWUAWR-B",
+  "seals": "PQS",
+  "tally": 6
+ },
+ "XENIA/659": {
+  "border": 3,
+  "business": 11,
+  "roads": "LD-C",
+  "seals": "GV",
+  "tally": 2
+ },
+ "XENIA/664": {
+  "border": 3,
+  "business": 32,
+  "roads": "UWRCWDA-F",
+  "seals": "K?",
+  "tally": 3
+ },
+ "XENIA/732": {
+  "border": 3,
+  "business": 41,
+  "roads": "RLARWCACCCA-E",
+  "seals": "RU",
+  "tally": 3
+ },
+ "XENIA/819": {
+  "border": 1,
+  "business": 42,
+  "roads": "RARL-A",
+  "seals": "EN",
+  "tally": 5
+ },
+ "XENIA/889": {
+  "border": 1,
+  "business": 21,
+  "roads": "CACLDAAUWC-C",
+  "seals": "M??",
+  "tally": 7
+ },
+ "XENIA/970": {
+  "border": 8,
+  "business": 23,
+  "roads": "AL-B",
+  "seals": "ST",
+  "tally": 4
+ },
+ "XENIA/973": {
+  "border": 8,
+  "business": 22,
+  "roads": "CCLRCUDAUP-F",
+  "seals": "MO",
+  "tally": 11
+ },
+ "XENIA/982": {
+  "border": 4,
+  "business": 91,
+  "roads": "CUPA-D",
+  "seals": "??",
+  "tally": 4
+ },
+ "XENIA/992": {
+  "border": 4,
+  "business": 31,
+  "roads": "DCLDUAPAD-E",
+  "seals": "?",
+  "tally": 6
+ },
+ "YARROW/104": {
+  "border": 3,
+  "business": 22,
+  "roads": "AUCWRUCDRWCD-B",
+  "seals": "L?",
+  "tally": 6
+ },
+ "YARROW/118": {
+  "border": 1,
+  "business": 22,
+  "roads": "ALWCUU-F",
+  "seals": "OU",
+  "tally": 6
+ },
+ "YARROW/166": {
+  "border": 1,
+  "business": 23,
+  "roads": "LWRWD-C",
+  "seals": "C?",
+  "tally": 2
+ },
+ "YARROW/178": {
+  "border": 3,
+  "business": 11,
+  "roads": "PR-E",
+  "seals": "HX?",
+  "tally": 3
+ },
+ "YARROW/237": {
+  "border": 2,
+  "business": 41,
+  "roads": "DWURPACWLRDUPLRWL-A",
+  "seals": "CGM",
+  "tally": 2
+ },
+ "YARROW/351": {
+  "border": 3,
+  "business": 32,
+  "roads": "DCDPACRCUL-D",
+  "seals": "P?",
+  "tally": 4
+ },
+ "YARROW/388": {
+  "border": 3,
+  "business": 32,
+  "roads": "WC-B",
+  "seals": "M",
+  "tally": 4
+ },
+ "YARROW/410": {
+  "border": 4,
+  "business": 42,
+  "roads": "CAWDDULWU-E",
+  "seals": "EFM",
+  "tally": 3
+ },
+ "YARROW/424": {
+  "border": 8,
+  "business": 91,
+  "roads": "AAUWCWAC-D",
+  "seals": "H?",
+  "tally": 4
+ },
+ "YARROW/506": {
+  "border": 3,
+  "business": 31,
+  "roads": "DAWDACALCUCA-C",
+  "seals": "??",
+  "tally": 4
+ },
+ "YARROW/520": {
+  "border": 8,
+  "business": 31,
+  "roads": "CWADPCUL-A",
+  "seals": "EK",
+  "tally": 5
+ },
+ "YARROW/522": {
+  "border": 8,
+  "business": 21,
+  "roads": "CR-F",
+  "seals": "CEG",
+  "tally": 5
+ },
+ "YARROW/555": {
+  "border": 4,
+  "business": 12,
+  "roads": "CRCPUC-B",
+  "seals": "JU",
+  "tally": 2
+ },
+ "YARROW/568": {
+  "border": 4,
+  "business": 11,
+  "roads": "LAWAWCRWUDC-A",
+  "seals": "A?",
+  "tally": 5
+ },
+ "YARROW/570": {
+  "border": 3,
+  "business": 12,
+  "roads": "UCPDLACUC-E",
+  "seals": "AR",
+  "tally": 8
+ },
+ "YARROW/633": {
+  "border": 2,
+  "business": 33,
+  "roads": "CDPACRAADCWLLWAUAWAL-D",
+  "seals": "MN",
+  "tally": 3
+ },
+ "YARROW/681": {
+  "border": 1,
+  "business": 21,
+  "roads": "ULRLAD-C",
+  "seals": "C?",
+  "tally": 4
+ },
+ "YARROW/777": {
+  "border": 1,
+  "business": 41,
+  "roads": "DDCLU-F",
+  "seals": "R",
+  "tally": 2
+ },
+ "YARROW/843": {
+  "border": 1,
+  "business": 21,
+  "roads": "ADPCPDU-A",
+  "seals": "DN",
+  "tally": 5
+ },
+ "YARROW/883": {
+  "border": 8,
+  "business": 23,
+  "roads": "RRUDWCAAWCUUWAULU-B",
+  "seals": "A??",
+  "tally": 9
+ },
+ "YARROW/899": {
+  "border": 3,
+  "business": 33,
+  "roads": "C-C",
+  "seals": "HKT",
+  "tally": 4
+ },
+ "YARROW/950": {
+  "border": 2,
+  "business": 11,
+  "roads": "CDDURDPAWLWDA-F",
+  "seals": "IU?",
+  "tally": 4
+ },
+ "YARROW/964": {
+  "border": 2,
+  "business": 42,
+  "roads": "UPDWRCPUU-E",
+  "seals": "BF",
+  "tally": 2
+ },
+ "YARROW/973": {
+  "border": 3,
+  "business": 31,
+  "roads": "DDW-D",
+  "seals": "JQU",
+  "tally": 4
+ },
+ "ZENITH/185": {
+  "border": 4,
+  "business": 32,
+  "roads": "CCWCUUPC-E",
+  "seals": "AQX",
+  "tally": 7
+ },
+ "ZENITH/242": {
+  "border": 4,
+  "business": 32,
+  "roads": "RLWCRDPDA-F",
+  "seals": "??",
+  "tally": 4
+ },
+ "ZENITH/258": {
+  "border": 8,
+  "business": 91,
+  "roads": "APLLACUCPCL-A",
+  "seals": "U",
+  "tally": 8
+ },
+ "ZENITH/266": {
+  "border": 3,
+  "business": 21,
+  "roads": "ARA-C",
+  "seals": "AM",
+  "tally": 4
+ },
+ "ZENITH/285": {
+  "border": 2,
+  "business": 23,
+  "roads": "CWAWLCLDCAR-B",
+  "seals": "AX",
+  "tally": 3
+ },
+ "ZENITH/295": {
+  "border": 2,
+  "business": 22,
+  "roads": "CWC-D",
+  "seals": "S?",
+  "tally": 5
+ },
+ "ZENITH/364": {
+  "border": 3,
+  "business": 11,
+  "roads": "URPDLDR-F",
+  "seals": "T?",
+  "tally": 7
+ },
+ "ZENITH/388": {
+  "border": 3,
+  "business": 12,
+  "roads": "CWRCA-D",
+  "seals": "IP",
+  "tally": 3
+ },
+ "ZENITH/389": {
+  "border": 1,
+  "business": 33,
+  "roads": "DARUCWUPAWCC-A",
+  "seals": "ILX",
+  "tally": 5
+ },
+ "ZENITH/460": {
+  "border": 1,
+  "business": 32,
+  "roads": "UAPUCCPLWDUPAUD-E",
+  "seals": "N",
+  "tally": 4
+ },
+ "ZENITH/462": {
+  "border": 3,
+  "business": 31,
+  "roads": "ADCUWDCCDAUWDRA-C",
+  "seals": "HM",
+  "tally": 4
+ },
+ "ZENITH/508": {
+  "border": 3,
+  "business": 31,
+  "roads": "UDPLPC-B",
+  "seals": "MR",
+  "tally": 4
+ },
+ "ZENITH/559": {
+  "border": 8,
+  "business": 42,
+  "roads": "LLUA-A",
+  "seals": "FM",
+  "tally": 1
+ },
+ "ZENITH/598": {
+  "border": 8,
+  "business": 41,
+  "roads": "CDWLWAPAWAUWLPALA-C",
+  "seals": "E?",
+  "tally": 1
+ },
+ "ZENITH/656": {
+  "border": 4,
+  "business": 11,
+  "roads": "CAWAWDWRC-D",
+  "seals": "JV?",
+  "tally": 4
+ },
+ "ZENITH/680": {
+  "border": 3,
+  "business": 11,
+  "roads": "RPA-B",
+  "seals": "EV",
+  "tally": 8
+ },
+ "ZENITH/720": {
+  "border": 1,
+  "business": 91,
+  "roads": "CAPC-F",
+  "seals": "A?",
+  "tally": 0
+ },
+ "ZENITH/755": {
+  "border": 2,
+  "business": 23,
+  "roads": "RLARLRCC-E",
+  "seals": "DO",
+  "tally": 2
+ },
+ "ZENITH/834": {
+  "border": 1,
+  "business": 33,
+  "roads": "WDAWU-F",
+  "seals": "DJ",
+  "tally": 1
+ },
+ "ZENITH/860": {
+  "border": 2,
+  "business": 22,
+  "roads": "CCLCACURC-D",
+  "seals": "EW",
+  "tally": 3
+ },
+ "ZENITH/887": {
+  "border": 1,
+  "business": 21,
+  "roads": "CPUWALR-A",
+  "seals": "NUW",
+  "tally": 1
+ },
+ "ZENITH/905": {
+  "border": 3,
+  "business": 91,
+  "roads": "WCARWADRCC-C",
+  "seals": "HM",
+  "tally": 4
+ },
+ "ZENITH/960": {
+  "border": 3,
+  "business": 32,
+  "roads": "CAALRCDCC-B",
+  "seals": "LW",
+  "tally": 4
+ },
+ "ZENITH/996": {
+  "border": 1,
+  "business": 12,
+  "roads": "AA-E",
+  "seals": "FW?",
+  "tally": 6
+ }
+}

@@ -1,0 +1,525 @@
+{
+  "filings": [
+    {
+      "day": 12,
+      "rows": {
+        "PIER/304": {
+          "merch": 6505,
+          "freight": 2,
+          "insurance": 1,
+          "border": 3254,
+          "taxable": 3254,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "R",
+          "strip": 3,
+          "duty": 537,
+          "refund": 0,
+          "net": 537,
+          "exposure": [
+            null,
+            0,
+            77
+          ],
+          "change": 537
+        },
+        "PIER/303": {
+          "merch": 6505,
+          "freight": 1,
+          "insurance": 0,
+          "border": 3253,
+          "taxable": 3253,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "K",
+          "strip": 3,
+          "duty": 537,
+          "refund": 0,
+          "net": 537,
+          "exposure": [
+            0,
+            77,
+            77
+          ],
+          "change": 537
+        },
+        "PIER/301": {
+          "merch": 5055,
+          "freight": 1,
+          "insurance": 0,
+          "border": 2528,
+          "taxable": 2528,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "K",
+          "strip": 3,
+          "duty": 416,
+          "refund": 0,
+          "net": 416,
+          "exposure": [
+            0,
+            195,
+            35
+          ],
+          "change": 416
+        },
+        "PIER/302": {
+          "merch": 9107,
+          "freight": 2,
+          "insurance": 1,
+          "border": 4555,
+          "taxable": 2733,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "-",
+          "strip": 0,
+          "duty": 615,
+          "refund": 0,
+          "net": 615,
+          "exposure": [
+            35,
+            null,
+            0
+          ],
+          "change": 615
+        }
+      },
+      "ways": 1,
+      "used": [
+        6,
+        3
+      ],
+      "churn": 9,
+      "totals": [
+        13590,
+        11768,
+        2105,
+        0,
+        2105,
+        2105
+      ],
+      "advice": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "open": [
+        [
+          "PIER/304",
+          12,
+          437
+        ],
+        [
+          "PIER/303",
+          12,
+          537
+        ],
+        [
+          "PIER/301",
+          12,
+          416
+        ],
+        [
+          "PIER/302",
+          12,
+          615
+        ]
+      ],
+      "deposit": 0,
+      "late": 0
+    },
+    {
+      "day": 15,
+      "rows": {
+        "PIER/304": {
+          "merch": 6505,
+          "freight": 2,
+          "insurance": 1,
+          "border": 3254,
+          "taxable": 3254,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "R",
+          "strip": 3,
+          "duty": 537,
+          "refund": 0,
+          "net": 537,
+          "exposure": [
+            null,
+            0,
+            144
+          ],
+          "change": 0
+        },
+        "PIER/303": {
+          "merch": 6505,
+          "freight": 1,
+          "insurance": 0,
+          "border": 3253,
+          "taxable": 3253,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "K",
+          "strip": 3,
+          "duty": 537,
+          "refund": 0,
+          "net": 537,
+          "exposure": [
+            0,
+            144,
+            77
+          ],
+          "change": 0
+        },
+        "PIER/301": {
+          "merch": 5055,
+          "freight": 1,
+          "insurance": 0,
+          "border": 2528,
+          "taxable": 2528,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 4,
+          "permit": "-",
+          "strip": 0,
+          "duty": 569,
+          "refund": 455,
+          "net": 114,
+          "exposure": [
+            144,
+            339,
+            0
+          ],
+          "change": -302
+        },
+        "PIER/302": {
+          "merch": 9107,
+          "freight": 2,
+          "insurance": 1,
+          "border": 4555,
+          "taxable": 2733,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "-",
+          "strip": 0,
+          "duty": 615,
+          "refund": 0,
+          "net": 615,
+          "exposure": [
+            77,
+            null,
+            0
+          ],
+          "change": 0
+        }
+      },
+      "ways": 1,
+      "used": [
+        3,
+        3
+      ],
+      "churn": 3,
+      "totals": [
+        13590,
+        11768,
+        2258,
+        455,
+        1803,
+        -302
+      ],
+      "advice": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "open": [
+        [
+          "PIER/304",
+          12,
+          49
+        ],
+        [
+          "PIER/303",
+          12,
+          537
+        ],
+        [
+          "PIER/301",
+          12,
+          114
+        ],
+        [
+          "PIER/302",
+          12,
+          615
+        ]
+      ],
+      "deposit": 0,
+      "late": 1
+    },
+    {
+      "day": 24,
+      "rows": {
+        "PIER/304": {
+          "merch": 6505,
+          "freight": 2,
+          "insurance": 1,
+          "border": 3254,
+          "taxable": 3254,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "R",
+          "strip": 3,
+          "duty": 537,
+          "refund": 0,
+          "net": 537,
+          "exposure": [
+            null,
+            0,
+            144
+          ],
+          "change": 0
+        },
+        "PIER/303": {
+          "merch": 6170,
+          "freight": 1,
+          "insurance": 0,
+          "border": 3086,
+          "taxable": 3086,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "K",
+          "strip": 3,
+          "duty": 509,
+          "refund": 0,
+          "net": 509,
+          "exposure": [
+            0,
+            144,
+            67
+          ],
+          "change": -28
+        },
+        "PIER/301": {
+          "merch": 5055,
+          "freight": 1,
+          "insurance": 0,
+          "border": 2528,
+          "taxable": 2528,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 4,
+          "permit": "-",
+          "strip": 0,
+          "duty": 569,
+          "refund": 455,
+          "net": 114,
+          "exposure": [
+            134,
+            329,
+            0
+          ],
+          "change": 0
+        },
+        "PIER/302": {
+          "merch": 9107,
+          "freight": 2,
+          "insurance": 1,
+          "border": 4555,
+          "taxable": 2733,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "-",
+          "strip": 0,
+          "duty": 615,
+          "refund": 0,
+          "net": 615,
+          "exposure": [
+            67,
+            null,
+            0
+          ],
+          "change": 0
+        }
+      },
+      "ways": 1,
+      "used": [
+        3,
+        3
+      ],
+      "churn": 0,
+      "totals": [
+        13423,
+        11601,
+        2230,
+        455,
+        1775,
+        -28
+      ],
+      "advice": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "open": [
+        [
+          "PIER/304",
+          12,
+          49
+        ],
+        [
+          "PIER/303",
+          12,
+          509
+        ],
+        [
+          "PIER/301",
+          12,
+          114
+        ],
+        [
+          "PIER/302",
+          12,
+          615
+        ]
+      ],
+      "deposit": 0,
+      "late": 10
+    },
+    {
+      "day": 28,
+      "rows": {
+        "PIER/304": {
+          "merch": 6505,
+          "freight": 2,
+          "insurance": 1,
+          "border": 3254,
+          "taxable": 3254,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "R",
+          "strip": 3,
+          "duty": 537,
+          "refund": 0,
+          "net": 537,
+          "exposure": [
+            null,
+            0,
+            42
+          ],
+          "change": 0
+        },
+        "PIER/303": {
+          "merch": 6170,
+          "freight": 1,
+          "insurance": 0,
+          "border": 3086,
+          "taxable": 3086,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "K",
+          "strip": 3,
+          "duty": 509,
+          "refund": 0,
+          "net": 509,
+          "exposure": [
+            0,
+            42,
+            32
+          ],
+          "change": 0
+        },
+        "PIER/301": {
+          "merch": 5055,
+          "freight": 1,
+          "insurance": 0,
+          "border": 2528,
+          "taxable": 2528,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "-",
+          "strip": 0,
+          "duty": 569,
+          "refund": 0,
+          "net": 569,
+          "exposure": [
+            32,
+            227,
+            0
+          ],
+          "change": 455
+        },
+        "PIER/302": {
+          "merch": 9107,
+          "freight": 2,
+          "insurance": 1,
+          "border": 4555,
+          "taxable": 2733,
+          "code": "P2",
+          "proof": "FORM",
+          "returns": 0,
+          "permit": "-",
+          "strip": 0,
+          "duty": 615,
+          "refund": 0,
+          "net": 615,
+          "exposure": [
+            67,
+            null,
+            0
+          ],
+          "change": 0
+        }
+      },
+      "ways": 1,
+      "used": [
+        3,
+        3
+      ],
+      "churn": 0,
+      "totals": [
+        13423,
+        11601,
+        2230,
+        0,
+        2230,
+        455
+      ],
+      "advice": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "open": [
+        [
+          "PIER/301",
+          28,
+          242
+        ]
+      ],
+      "deposit": 0,
+      "late": 10
+    }
+  ]
+}

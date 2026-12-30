@@ -1,0 +1,101 @@
+Registrar's return • investigation 52B
+
+Service technicians isolated the faulty channels on the affected batches below. These are findings about the printed traces, not exemptions from the entry, custody or water rules. Correct them in the order stated within each report. Only the ruling, not a request, has force. Ranges include both ends. Address the printed sample NUMBERS in time order, even on a reverse-feed chart. 'Before midnight' and 'after midnight' refer to the two printed sides of the boundary (the sample just after the rule is the first of the second shift). 'Survey' always means the preliminary QUAY determination, including the original shift. All receipt and pallet tests use the completed physical pairing. No corrections change a label or the midnight rule.
+
+Interchanged channels: exchange the two readings at each affected sample. Reversed polarity: exchange on and off. Backwards interval: reverse sample order within it. A channel block printed one sample late must move one sample earlier, with the first printed reading restored at the end of the block. Early is the reverse (last printed reading to the beginning). The recorder has a circular buffer; rotate only within the stated block. When a report refers to a channel that has already been corrected use its current readings.
+
+ASTER / Slipway test
+The proposed blanket exchange of the gate and water channels is too broad. Only for receipts below 500 did the two channels change places, and only through sample 10. On the corrected roll, the custody line has opposite polarity after midnight for all pallets the original survey put on the second shift.
+
+BIRCH / Repeat-scan hearing
+Undo a one-sample delay on the whole gate channel of loads in the blue perimeter. The same offset was requested for custody but declined. For those outside that perimeter the first six gate readings actually have reversed polarity. Independently, water was printed backwards between 05 and 15 on wet (W) surveys.
+
+CERES / Maintenance note 118
+The first shift's BOND and WATER plugs were crossed on receipts 300 through 799. Exchange them, then reverse BOND polarity from the last two samples before midnight through the first two after it on all receipts of 600 or more. The finding against MOVE applies to every receipt, not just that band: the complete trace was one sample early.
+
+DELTA / Dual gate lamps
+On pallets numbered below 400 the movement sensor is inverted. The relief electrician's correction of the cross-wiring between movement and custody comes next and applies only to samples 09–16 on survey rows bearing the original broken-seal check. Do not use the cured seal in that test.
+
+EMBER / Flooded terminal
+For wet and destroyed survey lots, not clear lots, the entire recorder ran backwards within the second shift: reverse each of the three channels on that side only. Afterwards correct the water polarity for the first eight samples for all pallets with an original tally above 25, even on a clear survey.
+
+FLINT / Driver countersignature
+The gate and custody channels were swapped during samples 04 through 13 for the first-shift surveys. The proposed correction at 14 was refused. After doing that, restore the whole custody trace one sample earlier for any pallet with an unbroken original seal (B not checked), irrespective of shift.
+
+GLEN / Panel replacement
+Second-shift water was wired to the movement jack and vice versa, except on witnessed destruction X. The replacement panel was polarity reversed: after restoring that pair, invert movement on the second shift for blue cells, including X. The despatch request to undo earlier water readings has no standing.
+
+HERON / Relief buffer
+Receipts up to and including 525 used the old ring: the BOND block 05–16 is one sample late. Larger receipts used the new ring with the same block one sample early. All have a transposed BOND/WATER pair during samples 07 through 11, to be corrected after fixing the ring.
+
+IONA / First shift
+For pallets with 20 or fewer units as loaded, reverse the order of the first-shift movement readings. For all heavier loads invert first-shift movement instead. One further change: for the originally broken seals inside blue, the custody readings in the final five slots have reversed polarity.
+
+JUNO / Logger 2
+On survey receipts between 201 and 700 the gate and water were connected to one another's inputs from 03 through 14. Reconnect first. Next, on the clear survey rows only, correct the entire water trace, which printed one sample early. The sample number correction requested by the operator was denied.
+
+KESTREL / Secondary rack
+Only OUTSIDE blue were the last eight custody samples printed in reverse order. The second finding covers all originally broken seals, not just that rack: the first eight custody samples have negative polarity. Finally, the last sample before midnight and the first one after it were interchanged on the movement trace for every row.
+
+LARCH / Receipt reconciliation
+Receipt numbers from 500 on had the gate line one sample late before midnight only; restore it. For the others the affected gate block is after midnight only, also one late. The custody and water channels changed places on both sides of midnight for all receipts where the load-sheet tally reached 30.
+
+MICA / Colour switch
+Ignore the draft limiting this finding to first shift. On wet survey rows, exchange the movement and custody channels for the whole chart. Next, on anything in blue, exchange custody and water from 06 to 16. The changed colour of the midnight stroke is immaterial.
+
+NORTH / False positives
+Invert the water indication throughout the recorder for receipts above 700. On every other receipt except those from a destroyed survey, reverse the time order of the movement trace from 02 through 13. The tally correction officer has no authority over this distinction.
+
+OLIVE / Probe replacement
+Movement and water exchanged positions during samples 05–10 on the first-shift surveys; on the other surveys this happened from 09 to 14. Correct those transpositions. The movement relay then needs a polarity correction on all second-shift samples, but only if the original B box was empty or cancelled.
+
+PEARL / Cargo switchboard
+For pallet numbers 250 to 750, exchange movement and custody until midnight. Afterwards, for that same range, the custody and water channels traded places on the second shift. For pallets outside the range, water alone printed in reverse order for the entire chart.
+
+QUARTZ / Solenoid stop
+Gate input on loads of at least 24 units as loaded is inverted on the second shift. Smaller loads instead have inverted BOND on the second shift. The shore engineer confirmed a separate timing slip for the entire water trace on any preliminary C: the print is one sample late.
+
+ROWAN / Lost winding
+Pallets inside blue have the movement trace reversed in time over 01–12. The opposite-polarity assertion for the same trace was dismissed. Once that is done swap the readings of movement and water at 07–16 on receipts 450 and above, inside blue or out.
+
+SWIFT / Right-hand bank
+The two high channels wired to the wrong terminals were BOND and WATER, not MOVE and BOND. Swap them at samples 01 to 12 on receipts below 650. The gate buffer printed one sample early from 02 through 15 on all original second-shift surveys.
+
+TAMAR / Two replacement looms
+The original B check controls the remedy. If present, invert every movement reading from sample 04 through the end. Otherwise exchange movement and custody on 04–16. In either case WATER between the first and last samples of the first shift is backwards, including both endpoints.
+
+UNION / Engineer's dissent
+The proposal to invert all the custody lines is rejected; only the unsealed blue cohort (original B present, blue cell) has inverted custody, and only at 07 through 16. Apply the additional movement/water interchange throughout the chart for any preliminary W, whether in that cohort or not.
+
+VESTA / Short supply
+The charting of the first nine movement readings was one sample late for all pallets up to number 600 inclusive. For higher numbers the final nine movement readings were one sample late. Regardless of pallet number, switch the polarity of all after-midnight water readings for the first-shift surveys only.
+
+WREN / Running repair
+For the original clear surveys, BOND and MOVE were transposed for the first shift. For the original wet surveys, BOND and MOVE were transposed for the second shift. Neither applies to surveyed X. Once corrected, reverse the order of samples 03–15 on custody for the blue cells only, including any X.
+
+XENIA / Water monitor
+Every row with at least 33 units on its initial tally had WATER inverted for samples 03–14. Rows with fewer units had a gate delay of one sample over the full 16 samples. After correcting these, exchange BOND and WATER for the second shift on survey receipts 300–600 only.
+
+YARROW / Approved patch
+Reverse the time order of all three channels on receipts below 350, each over the entire roll. Then interchange gate and custody readings through sample 08 on all pallets over number 500. The shift boundary itself is printed correctly and stays put.
+
+ZENITH / Socket 4
+For any pallet originally outside blue, gate and water exchanged sockets in the last seven intervals. Inside blue the same happened in the first seven. After that, invert the middle eight custody readings (05 to 12) for the original late-shift surveys only.
+
+BANNER / Patrol correction
+Except on preliminary X, the first-shift custody trace printed one sample early and the second-shift custody trace printed one late. Correct the halves separately. Independently the movement trace was inverted during samples 05–12 on all receipts including X.
+
+CLOVE / Watermark
+Within blue, correct the reversed polarity on movement from 01 to 10. Outside blue, correct the polarity on the BOND channel over the same interval. Then on any row with the original B mark swap MOVE and WATER across the whole roll. The carrier's request to preserve the printed water readings is denied.
+
+DART / Night gate
+For original second-shift surveys, reverse the order of the entire movement trace. For original first-shift surveys the movement trace from 05–16 is one sample early. Finally, invert the second-shift BOND readings on receipts below 575. The proposal to exclude blue cells from the latter remedy failed.
+
+FINCH / Signed addendum
+For pallets numbered 400 and above the first shift has inverted water; below 400 the second shift has inverted water. After making these corrections, every surveyed W or X has a transposition of custody and movement during samples 02 to 15. The exception sought for unbroken seals was refused.
+
+IRIS / Crossed feeds
+First transpose BOND and WATER at samples 04–13 on original clear surveys. Then transpose MOVE and BOND during the second shift on all receipts greater than 450. Only after both corrections, roll back the one-sample delay in the full MOVE buffer for the originally broken seals.
+
+LYNX / Final joint minute
+For the original tallies of 30 or more, reverse the order of the last ten custody samples. For the others, reverse the order of the first ten custody samples. After that, exchange gate and water on samples 06 through 14 for all non-destroyed surveys. Invert custody at every second-shift sample of each blue cell, including X.

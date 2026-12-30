@@ -1,0 +1,355 @@
+{
+  "results": {
+    "tool": {
+      "name": "larkspur-recovery"
+    },
+    "summary": {
+      "tests": 56,
+      "passed": 56,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 0,
+      "other": 0,
+      "start": 1798576554171,
+      "stop": 1798576631608
+    },
+    "tests": [
+      {
+        "name": "duplex.quadrature",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.crossover",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.turnstile",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.index",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.stages",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.orthogonal",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.gyroscope",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.islands",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.twins",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.spindle",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.clipped",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.release",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.short",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "duplex.through",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.endpoints",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.echoes",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.parity",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.odd_lags",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.orbit",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.cycle",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.drift",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.swell",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.plane",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.saddle",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.sheet",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.eclipse",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.harmonic",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "volterra.notches",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.notch",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.silent_anchor",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.planes",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.wide",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.woven",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.cascade",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.bridge",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.dark_port",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.spectral",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.dropout",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.loopback",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.crossing",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.tangents",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "polyphase.mirrors",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.rails",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.close",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.offset",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.seam",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.isotropic",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.jordan_grid",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.moving_null",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.unpaired",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.decoy",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.cirrus",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.chopper",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.equinox",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.winding",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      },
+      {
+        "name": "attention.drizzle",
+        "status": "passed",
+        "duration": 0,
+        "message": "OK"
+      }
+    ]
+  }
+}

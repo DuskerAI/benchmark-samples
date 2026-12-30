@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "9b6a2b38-2f88-4e71-ad7e-e382765e3b42",
+  "task_name": "private-bench/bilinear-dsp-retargeting",
+  "trial_name": "bilinear-dsp-retargeting__kBkG9Bc",
+  "trial_uri": "jobs/bilinear-dsp-retargeting-20261229T125326Z/bilinear-dsp-retargeting__kBkG9Bc",
+  "task_id": {
+    "path": "tasks/bilinear-dsp-retargeting"
+  },
+  "source": null,
+  "task_checksum": "b9bd0d55900d5327371726775c79b1ba22050569612d8c8b5db12fac663c977e",
+  "config": {
+    "schema_version": 1,
+    "task": {
+      "path": "tasks/bilinear-dsp-retargeting",
+      "git_url": null,
+      "git_commit_id": null,
+      "name": null,
+      "ref": null,
+      "overwrite": false,
+      "download_dir": null,
+      "source": null
+    },
+    "trial_name": "bilinear-dsp-retargeting__kBkG9Bc",
+    "trials_dir": "jobs/bilinear-dsp-retargeting-20261229T125326Z",
+    "install_only": false,
+    "atif_versions": null,
+    "atif_allow_major_conversion": false,
+    "timeout_multiplier": 1.0,
+    "agent_timeout_multiplier": null,
+    "verifier_timeout_multiplier": null,
+    "agent_setup_timeout_multiplier": null,
+    "environment_build_timeout_multiplier": null,
+    "agent": {
+      "name": "codex",
+      "import_path": null,
+      "model_name": "openai/gpt-6.3-astra",
+      "base_url": null,
+      "model_api_key_name": null,
+      "model_api_format": null,
+      "skip_model_parsing": false,
+      "n_concurrent": null,
+      "concurrency_group": null,
+      "skills": [],
+      "override_timeout_sec": null,
+      "override_setup_timeout_sec": null,
+      "max_timeout_sec": null,
+      "resume_trajectory": false,
+      "load_trajectory": null,
+      "extra_allowed_hosts": [],
+      "kwargs": {
+        "version": "0.180.0",
+        "reasoning_effort": "max"
+      },
+      "mcp_servers": []
+    },
+    "user_agent": null,
+    "environment": {
+      "type": "docker",
+      "import_path": null,
+      "force_build": false,
+      "delete": true,
+      "stream": false,
+      "record": false,
+      "cpu_enforcement_policy": "auto",
+      "memory_enforcement_policy": "auto",
+      "override_cpus": null,
+      "override_memory_mb": null,
+      "override_storage_mb": null,
+      "override_gpus": null,
+      "override_tpu": null,
+      "mounts": null,
+      "extra_docker_compose": [],
+      "kwargs": {},
+      "extra_allowed_hosts": []
+    },
+    "verifier": {
+      "override_timeout_sec": null,
+      "max_timeout_sec": null,
+      "disable": false
+    },
+    "override_error_policy": {},
+    "artifacts": [],
+    "extra_instruction_paths": [],
+    "extra_instructions": [],
+    "job_id": "a30dd226-de3c-4712-9388-1ce7d67854ee",
+    "source_trial": null
+  },
+  "agent_info": {
+    "name": "codex",
+    "version": "0.180.0",
+    "model_info": {
+      "name": "gpt-6.3-astra",
+      "provider": "openai"
+    }
+  },
+  "agent_result": {
+    "n_input_tokens": 9320370,
+    "n_cache_tokens": 9195749,
+    "n_output_tokens": 63550,
+    "cost_usd": 7.217267599999999,
+    "model_usage": {
+      "gpt-6.3-astra": {
+        "n_input_tokens": 9320370,
+        "n_cache_tokens": 9195749,
+        "n_output_tokens": 63550,
+        "cost_usd": 7.217267599999999
+      }
+    },
+    "rollout_details": null,
+    "metadata": null
+  },
+  "verifier_result": {
+    "rewards": {
+      "reward": 0.0
+    }
+  },
+  "verifier_environment_mode": "separate",
+  "exception_info": null,
+  "started_at": "2026-12-29T12:53:29.684337Z",
+  "finished_at": "2026-12-29T13:26:30.393366Z",
+  "environment_setup": {
+    "started_at": "2026-12-29T12:53:29.830651Z",
+    "finished_at": "2026-12-29T12:53:36.259999Z"
+  },
+  "agent_setup": {
+    "started_at": "2026-12-29T12:53:36.260023Z",
+    "finished_at": "2026-12-29T12:53:36.492643Z"
+  },
+  "agent_execution": {
+    "started_at": "2026-12-29T12:53:36.492979Z",
+    "finished_at": "2026-12-29T13:23:42.872489Z"
+  },
+  "verifier": {
+    "started_at": "2026-12-29T13:23:54.499857Z",
+    "finished_at": "2026-12-29T13:26:30.393346Z"
+  },
+  "step_results": null,
+  "reward_valid": true
+}
